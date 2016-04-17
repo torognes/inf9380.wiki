@@ -3,8 +3,7 @@
 
 ## Places
 
-* [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/), Gaustadalléen 23A, Oslo
-* [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/), Gaustadalléen 23B, Oslo
+
 
 ## Schedule
 
@@ -12,7 +11,7 @@ Lecturers [indicated with initials] are listed in the next section.
 
 ### Monday 18 April 2016
 
-Room: Lille Auditorium, Kristen Nygaards hus
+Room: Lille Auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/)
 
 09.00-09.15 Information about NORBIS [CS]
 
@@ -35,7 +34,7 @@ Room: Lille Auditorium, Kristen Nygaards hus
 
 ### Tuesday 19 April 2016
 
-Room: 1416 Smalltalk, Ole-Johan Dahls hus
+Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 High performance scientific computing [AA]
 
@@ -54,7 +53,7 @@ Room: 1416 Smalltalk, Ole-Johan Dahls hus
 
 ### Wednesday 20 April 2016
 
-Room: 2465 Prolog, Ole-Johan Dahls hus
+Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Code and data management with version control and hands-on [LCT]
 
@@ -65,7 +64,7 @@ Room: 2465 Prolog, Ole-Johan Dahls hus
 
 ### Thursday 21 April
 
-Room: 2452 Pascal, Ole-Johan Dahls hus
+Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Programming for HPC 1 [ML]
 
@@ -81,7 +80,7 @@ Room: 2452 Pascal, Ole-Johan Dahls hus
 
 ### Friday 22 April 2016
 
-Room: 1456 Shell, Ole-Johan Dahls hus
+Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Programming for HPC 2 [ML]
 
@@ -97,7 +96,7 @@ Room: 1456 Shell, Ole-Johan Dahls hus
 
 ### Monday 25 April 2016
 
-Room: Lille auditorium, Kristen Nygaards hus
+Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/)
 
 09.00-10.00 Theoretical overview of mapping and assembly [TR]
 
@@ -115,7 +114,7 @@ Room: Lille auditorium, Kristen Nygaards hus
 
 ### Tuesday 26 April 2016
 
-Room: 1416 Smalltalk, Ole-Johan Dahls hus
+Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Parallelisation of bioinformatics tools [MWW]
 
@@ -126,7 +125,7 @@ Room: 1416 Smalltalk, Ole-Johan Dahls hus
 
 ### Wednesday 27 April 2016
 
-Room: 2465 Prolog, Ole-Johan Dahls hus
+Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Abel [SR + AA]
 
@@ -146,7 +145,7 @@ Room: 2465 Prolog, Ole-Johan Dahls hus
 
 ### Thursday 28 April 2016
 
-Room: 2452 Pascal, Ole-Johan Dahls hus
+Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Parallelize bioinformatics workflow [AA]
 
@@ -164,7 +163,7 @@ Room: 2452 Pascal, Ole-Johan Dahls hus
 
 ### Friday 29 April 2016
 
-Room: 1456 Shell, Ole-Johan Dahls hus
+Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 09.00-12.00 Galaxy [BG]
 
