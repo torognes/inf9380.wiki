@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
 
 Basic unix competence and basic knowledge of bioinformatics applications is required. Basic programming skills, preferably in Python, as well. 
 
