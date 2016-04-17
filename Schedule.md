@@ -1,4 +1,4 @@
-# Schedule
+## Schedule
 
 Lecturers [indicated with initials] are listed on the [[Lecturers]] page.
 
