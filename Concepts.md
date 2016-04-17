@@ -8,6 +8,7 @@ Concepts the course wants to teach are listed below.
 Examples:
 * assembly
 * bwa mapping
+
 for course: script it in python
 
 2) Split the input data file, run tool each, merge results
@@ -15,6 +16,7 @@ Examples:
 * mapping reads (bwa, samtools merge)
 * calling SNPs per chromosome
 * MapReduce
+
 for course: script it in python
 
 3) MPI-like: split job on non-shared memory
