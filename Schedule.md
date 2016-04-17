@@ -1,5 +1,7 @@
 # Schedule
 
+The course is scheduled from Monday to Friday 18-22 and 25-29 April, from 09.00 to 17.00. Lunch will be from 12.00 to 13.00 every day.
+
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
 
