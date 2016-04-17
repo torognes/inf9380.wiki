@@ -10,11 +10,11 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 
 Please see the following pages for details about the course:
 
-*[[Schedule]]
-*[[Meals]]
-*[Organisers and lecturers](People)
-*[Concepts taught in the course](Concepts)
-*[[Prerequisites]]
+* [[Schedule]]
+* [[Meals]]
+* [Organisers and lecturers](People)
+* [Concepts taught in the course](Concepts)
+* [[Prerequisites]]
 
 ### Required equipment
 All students need to bring their own laptop computer.
