@@ -8,6 +8,31 @@
 
 [Map](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
+## Teachers
+
+AA	Abdulrahman Azab, IFI/USIT, UiO
+
+AS	Andreas Buzh Skau, USIT, UiO
+
+BG	Björn Grüning, University of Freiburg, Germany
+
+BHM	Bjørn-Helge Mevik, USIT, UiO
+
+CS	Christine Stansberg, UiB (NORBIS coordinator)
+
+LCT	Leon Charl du Toit, USIT, UiO
+
+LN	Lex Nederbragt, IBV/IFI, UiO
+
+ML	Martti Louhivuori, CSC, Finland
+
+MMW	Merete Molton Worren, IFI, UiO / OUS
+
+OWS	Ole Widar Saastad, USIT, UiO
+
+TR	Torbjørn Rognes, IFI, UiO
+
+SR	Sabry Razick
 
 ## Schedule
 
