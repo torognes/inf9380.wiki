@@ -17,9 +17,14 @@ Please see the [[Schedule]] for details.
 
 Please see the [[People]] page.
 
+
 ### Concepts the course wants to teach
 
 Please see the [[Concepts]] page.
+
+### Prerequisites
+
+Basic unix competence and basic knowledge of bioinformatics applications is required. Basic programming skills, preferably in Python, as well. A list of subjects that should be familiar is listed on the [[Prerequisites]] page.
 
 ### Required equipment
 All students need to bring their own laptop computer.
