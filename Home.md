@@ -25,5 +25,5 @@ All students need to bring their own laptop computer. SSH Terminal is required t
 (http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
-#### Abel project
-Abel project ln0002k will be used during the course.
+#### HPC cluster account
+[Abel](http://www.uio.no/english/services/it/research/hpc/abel/) HPC cluster will be used for hands-on exercises and for the test. Project account for the course is "ln0002k". All course participants will be members of this project account.
