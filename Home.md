@@ -13,6 +13,7 @@ Please see the following pages for details about the course:
 * [[Prerequisites]]
 * [Concepts taught in the course](Concepts)
 * [[Schedule]]
+* [[Exam]]
 * [Organisers and lecturers](People)
 * [[Meals]]
 
