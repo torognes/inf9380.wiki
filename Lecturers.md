@@ -1,5 +1,7 @@
 # Lecturers
 
+People involved in organising the course and lecturers:
+
 Initials | Name | Affiliation
 --- | --- | ---
 AA | Abdulrahman Azab | IFI/USIT, UiO
