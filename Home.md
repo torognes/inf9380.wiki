@@ -8,6 +8,8 @@ Welcome to the wiki!
 
 Room: Lille Auditorium, Kristen Nygaards hus
 
+#### Section 1 Introduction
+
 09.00-09.15 Information about NORBIS [CS]
 
 09.15-10.00 Introduction to the course [AA]
