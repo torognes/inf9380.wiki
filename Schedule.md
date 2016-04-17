@@ -4,6 +4,7 @@ The course is scheduled from Monday to Friday 18-22 and 25-29 April, from 09.00 
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
+## Week 1
 
 ### Monday 18 April 2016
 
@@ -89,6 +90,8 @@ Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/g
 
 13.00-17.00 Programming for HPC 2 (continued) [ML]
 
+
+## Week 2
 
 ### Monday 25 April 2016
 
