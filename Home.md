@@ -16,7 +16,7 @@ Room: Lille Auditorium, Kristen Nygaards hus
 
 13.00-14.00 Hands on with server hardware [AA+AS]
 
-14.15-15.00 Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers. Room: Nucleus, Biokuben, Kristine Bonnevie’s building
+14.15-15.00 Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers. Room: Nucleus, Bikuben, Kristine Bonnevie’s building
 
 15.30-16.45 Performance efficiency analysis [OWS]
 
