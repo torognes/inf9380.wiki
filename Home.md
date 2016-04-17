@@ -6,14 +6,17 @@
 
 This is a course organised at the [University of Oslo](http://www.uio.no/) and funded by [NORBIS](http://www.norbis.no/).
 
+
 ### Dates and times
 18-22 and 25-29 April 2016, Monday-Friday 9-17 (Lunch 12-13)
 
 Please see the [[Schedule]] for details.
 
+
 ### Organisers and Lecturers
 
-Please see the [[Lecturers]] page.
+Please see the [[People]] page.
+
 
 ### Required equipment
 All students need to bring their own laptop computer.
