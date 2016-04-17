@@ -56,7 +56,7 @@ Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 13.00-17.00 Parallel programming [TR]
 
 
-### Thursday 21 April
+### Thursday 21 April 2016
 
 Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
@@ -124,12 +124,11 @@ Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 09.00-12.00 Abel [SR + AA]
 
 * SLURM queuing
+* Overview of arrayrun, srun & sdag, how to automatically run multiple slurm scripts
 
 12.00-13.00 Lunch
 
 13.00-14.00 Abel (continued) [SR + AA]
-
-* Overview of arrayrun, srun & sdag, how to automatically run multiple slurm scripts
 
 14.15-17.00 Cloud computing [AA]
 
