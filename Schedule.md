@@ -8,25 +8,10 @@
 
 [Map](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
-## Teachers
-
-Initials | Name | Affiliation
---- | --- | ---
-AA | Abdulrahman Azab | IFI/USIT, UiO
-AS | Andreas Buzh Skau | USIT, UiO
-BG | Björn Grüning | University of Freiburg, Germany
-BHM | Bjørn-Helge Mevik | USIT, UiO
-CS | Christine Stansberg | UiB (NORBIS coordinator)
-LCT | Leon Charl du Toit | USIT, UiO
-ML | Martti Louhivuori | CSC, Finland
-MMW | Merete Molton Worren | IFI, UiO / OUS
-OWS | Ole Widar Saastad | USIT, UiO
-SR | Sabry Razick | USIT, UiO
-TR | Torbjørn Rognes | IFI, UiO
-
 
 ## Schedule
 
+Lecturers are indicated in the next section.
 
 ### Monday 18 April 2016
 
@@ -198,3 +183,19 @@ Room: 1456 Shell, Ole-Johan Dahls hus
 16.30-17.00 Course evaluation
 
 Good bye!
+
+## Teachers
+
+Initials | Name | Affiliation
+--- | --- | ---
+AA | Abdulrahman Azab | IFI/USIT, UiO
+AS | Andreas Buzh Skau | USIT, UiO
+BG | Björn Grüning | University of Freiburg, Germany
+BHM | Bjørn-Helge Mevik | USIT, UiO
+CS | Christine Stansberg | UiB (NORBIS coordinator)
+LCT | Leon Charl du Toit | USIT, UiO
+ML | Martti Louhivuori | CSC, Finland
+MMW | Merete Molton Worren | IFI, UiO / OUS
+OWS | Ole Widar Saastad | USIT, UiO
+SR | Sabry Razick | USIT, UiO
+TR | Torbjørn Rognes | IFI, UiO
