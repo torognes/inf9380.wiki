@@ -9,7 +9,7 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 ### Dates and times
 18-22 and 25-29 April 2016, Monday-Friday 9-17 (Lunch 12-13)
 
-Please see the [Schedule](Schedule) for details.
+Please see the [[Schedule]] for details.
 
 
 ### Required equipment
