@@ -1,4 +1,4 @@
-## Concepts
+# Concepts
 
 Concepts the course wants to teach are listed below.
 
