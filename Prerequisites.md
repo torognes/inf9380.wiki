@@ -2,7 +2,7 @@
 
 Basic unix competence and basic knowledge of bioinformatics applications is required. Basic programming skills, preferably in Python, as well. 
 
-Below is a list of subjects that we assume students are familiar with before taking the course.
+List of subjects assumed students are familiar with before taking the course:
 
 * fasta
 * fastq
