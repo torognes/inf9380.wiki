@@ -1,8 +1,10 @@
-Welcome to the INF9380 HPC in Bioinformatics wiki!
+# INF9380 HPC in Bioinformatics
 
-### Schedule
+Welcome to the wiki!
 
-## Monday 18 April 2016
+## Schedule
+
+### Monday 18 April 2016
 
 Room: Lille Auditorium, Kristen Nygaards hus
 
