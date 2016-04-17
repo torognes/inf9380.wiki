@@ -1,6 +1,12 @@
-# INF9380 HPC in Bioinformatics
+# INF5380 / INF9380 NORBIS course in High-Performance Bioinformatics
 
-Welcome to the wiki!
+
+## Places
+
+* Kristen Nygaards hus, Gaustadalléen 23A, Oslo
+* Ole-Johan Dahls hus, Gaustadalléen 23B, Oslo
+
+[Map](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
 
 ## Schedule
