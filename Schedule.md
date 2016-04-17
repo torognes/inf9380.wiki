@@ -28,9 +28,9 @@ MMW: Merete Molton Worren, IFI, UiO / OUS
 
 OWS: Ole Widar Saastad, USIT, UiO
 
-TR: Torbjørn Rognes, IFI, UiO
-
 SR: Sabry Razick, USIT, UiO
+
+TR: Torbjørn Rognes, IFI, UiO
 
 
 ## Schedule
