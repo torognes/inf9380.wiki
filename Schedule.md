@@ -10,7 +10,7 @@
 
 ## Teachers
 
--+-+-
+
 AA | Abdulrahman Azab | IFI/USIT, UiO
 AS | Andreas Buzh Skau | USIT, UiO
 
