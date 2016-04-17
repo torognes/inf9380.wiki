@@ -1,7 +1,7 @@
-High-Performance Computing in Bioinformatics
+# High-Performance Computing in Bioinformatics
 
 [INF5380](http://www.uio.no/studier/emner/matnat/ifi/INF5380/) /
-[INF9380](http://www.uio.no/studier/emner/matnat/ifi/INF9380/)
+[INF9380](http://www.uio.no/studier/emner/matnat/ifi/INF9380/) /
 [NORBIS](http://norbis.b.uib.no/activities/courses/high-performance-computing-in-bioinformatics/)
 
 ### Dates and times
