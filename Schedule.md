@@ -98,14 +98,14 @@ Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 
 10.15-12.00 Bioinformatics workflows [MMW]
 
-12.00-13.00 Free warm lunch in the cantina
-
-13.00-17.00 Bioinformatics workflows (continued) [MMW]
-
 * Introduction to bioinformatics tools and workflows  
 * Overview of Variant-Calling Workflow (using GATK)
 * Alignment, example aligners
 * Hands on
+
+12.00-13.00 Free warm lunch in the cantina
+
+13.00-17.00 Bioinformatics workflows (continued) [MMW]
 
 
 ### Tuesday 26 April 2016
