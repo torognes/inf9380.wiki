@@ -112,9 +112,13 @@ Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 
 Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
-09.00-12.00 Parallelisation of bioinformatics tools [MWW]
+09.00-12.00 Parallelisation of bioinformatics tools [MMW]
 
 * Overview of ChIP-Seq or (mi)RNA-Seq
+
+12.00-13.00 Lunch
+
+13.00-15.45 Parallelisation of bioinformatics tools (continued) [MMW]
 
 16.00-17.00 Parallel programming with R [BHM]
 
@@ -174,4 +178,3 @@ Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/g
 16.30-17.00 Course evaluation
 
 Good bye!
-
