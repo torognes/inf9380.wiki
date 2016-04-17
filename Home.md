@@ -17,7 +17,7 @@ Please see the following pages for details about the course:
 * [[Meals]]
 
 #### Required equipment
-All students need to bring their own laptop computer.
+All students need to bring their own laptop computer. SSH Terminal is required to [Access the UiO Abel Cluster](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/user-account.html). Windows users should install [Putty](https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi).
 
 #### Recommended book
 Victor Eijkhout: [Introduction to High-Performance Scientific Computing]
