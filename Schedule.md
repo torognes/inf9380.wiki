@@ -15,7 +15,7 @@ Lecturers [indicated with initials] are listed in the next section.
 
 ### Monday 18 April 2016
 
-Room: Lille Auditorium, Kristen Nygaards hus
+#### Room: Lille Auditorium, Kristen Nygaards hus
 
 09.00-09.15 Information about NORBIS [CS]
 
