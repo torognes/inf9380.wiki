@@ -20,7 +20,7 @@ Room: Lille Auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 
 13.00-14.00 Hands on with server hardware [AA+AS]
 
-14.15-15.00 Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers. **Room: Nucleus, [Bikuben](http://www.mn.uio.no/ibv/om/bikuben/), [Kristine Bonnevie’s building](http://www.uio.no/om/finn-fram/omrader/blindern/bl18/)**
+14.15-15.00 [Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers](http://www.mn.uio.no/english/research/about/centre-focus/digital-life-norway/). **Room: Nucleus, [Bikuben](http://www.mn.uio.no/ibv/om/bikuben/), [Kristine Bonnevie’s building](http://www.uio.no/om/finn-fram/omrader/blindern/bl18/)**
 
 15.30-16.45 Performance efficiency analysis [OWS]
 
