@@ -1,6 +1,6 @@
-# Lecturers
+# People
 
-People involved in organising the course and lecturers:
+Teachers and people involved in organising the course:
 
 Initials | Name | Affiliation
 --- | --- | ---
