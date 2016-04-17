@@ -1,8 +1,8 @@
+High-Performance Computing in Bioinformatics
+
 [INF5380](http://www.uio.no/studier/emner/matnat/ifi/INF5380/) /
 [INF9380](http://www.uio.no/studier/emner/matnat/ifi/INF9380/)
-[NORBIS course](http://norbis.b.uib.no/activities/courses/high-performance-computing-in-bioinformatics/)
-in High-Performance Computing Bioinformatics
-
+[NORBIS](http://norbis.b.uib.no/activities/courses/high-performance-computing-in-bioinformatics/)
 
 ### Dates and times
 18-22 and 25-29 April 2016, Monday-Friday 9-17 (Lunch 12-13)
