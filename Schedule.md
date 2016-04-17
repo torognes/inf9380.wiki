@@ -10,29 +10,28 @@
 
 ## Teachers
 
-AA	Abdulrahman Azab, IFI/USIT, UiO
+AA: Abdulrahman Azab, IFI/USIT, UiO
 
-AS	Andreas Buzh Skau, USIT, UiO
+AS: Andreas Buzh Skau, USIT, UiO
 
-BG	Björn Grüning, University of Freiburg, Germany
+BG: Björn Grüning, University of Freiburg, Germany
 
-BHM	Bjørn-Helge Mevik, USIT, UiO
+BHM: Bjørn-Helge Mevik, USIT, UiO
 
-CS	Christine Stansberg, UiB (NORBIS coordinator)
+CS: Christine Stansberg, UiB (NORBIS coordinator)
 
-LCT	Leon Charl du Toit, USIT, UiO
+LCT: Leon Charl du Toit, USIT, UiO
 
-LN	Lex Nederbragt, IBV/IFI, UiO
+ML: Martti Louhivuori, CSC, Finland
 
-ML	Martti Louhivuori, CSC, Finland
+MMW: Merete Molton Worren, IFI, UiO / OUS
 
-MMW	Merete Molton Worren, IFI, UiO / OUS
+OWS: Ole Widar Saastad, USIT, UiO
 
-OWS	Ole Widar Saastad, USIT, UiO
+TR: Torbjørn Rognes, IFI, UiO
 
-TR	Torbjørn Rognes, IFI, UiO
+SR: Sabry Razick, USIT, UiO
 
-SR	Sabry Razick
 
 ## Schedule
 
