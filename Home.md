@@ -4,6 +4,8 @@
 [INF9380](http://www.uio.no/studier/emner/matnat/ifi/INF9380/) /
 [NORBIS](http://norbis.b.uib.no/activities/courses/high-performance-computing-in-bioinformatics/)
 
+This is a course organised at the [University of Oslo](http://www.uio.no/) and funded by [NORBIS](http://www.norbis.no/).
+
 ### Dates and times
 18-22 and 25-29 April 2016, Monday-Friday 9-17 (Lunch 12-13)
 
