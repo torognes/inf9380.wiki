@@ -10,9 +10,9 @@
 
 ## Teachers
 
-AA: Abdulrahman Azab, IFI/USIT, UiO
-
-AS: Andreas Buzh Skau, USIT, UiO
+-+-+-
+AA | Abdulrahman Azab | IFI/USIT, UiO
+AS | Andreas Buzh Skau | USIT, UiO
 
 BG: Björn Grüning, University of Freiburg, Germany
 
