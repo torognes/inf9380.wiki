@@ -1,9 +1,6 @@
-# INF5380 / INF9380 NORBIS course in High-Performance Bioinformatics
-
-
 ## Schedule
 
-Lecturers [indicated with initials] are listed in the next section.
+Lecturers [indicated with initials] are listed on the [[Lecturers]] page.
 
 
 ### Monday 18 April 2016
