@@ -10,18 +10,18 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 
 Please see the following pages for details about the course:
 
-* [[Schedule]]
-* [[Meals]]
-* [Organisers and lecturers](People)
-* [Concepts taught in the course](Concepts)
 * [[Prerequisites]]
+* [Concepts taught in the course](Concepts)
+* [[Schedule]]
+* [Organisers and lecturers](People)
+* [[Meals]]
 
-### Required equipment
+#### Required equipment
 All students need to bring their own laptop computer.
 
-### Recommended book
+#### Recommended book
 Victor Eijkhout: [Introduction to High-Performance Scientific Computing]
 (http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
 
-### Abel project
+#### Abel project
 Abel project ln0002k will be used during the course.
