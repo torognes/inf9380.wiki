@@ -10,6 +10,11 @@
 
 ## Teachers
 
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
 
 AA | Abdulrahman Azab | IFI/USIT, UiO
 AS | Andreas Buzh Skau | USIT, UiO
