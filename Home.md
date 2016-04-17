@@ -20,9 +20,10 @@ Please see the following pages for details about the course:
 #### Required equipment
 All students need to bring their own laptop computer. SSH Terminal is required to [Access the UiO Abel Cluster](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/user-account.html). Windows users should install [Putty](https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi).
 
-#### Recommended book
-Victor Eijkhout: [Introduction to High-Performance Scientific Computing]
+#### Useful Material
+* Victor Eijkhout: [Introduction to High-Performance Scientific Computing]
 (http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
+* pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
 #### Abel project
 Abel project ln0002k will be used during the course.
