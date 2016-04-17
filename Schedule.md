@@ -1,6 +1,6 @@
 ## Schedule
 
-Lecturers [indicated with initials] are listed on the [[Lecturers]] page.
+Lecturers [indicated with initials] are listed on the [[people]] page.
 
 
 ### Monday 18 April 2016
