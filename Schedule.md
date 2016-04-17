@@ -3,11 +3,8 @@
 
 ## Places
 
-* Kristen Nygaards hus, Gaustadalléen 23A, Oslo
-* Ole-Johan Dahls hus, Gaustadalléen 23B, Oslo
-
-[Map](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
-
+* [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/), Gaustadalléen 23A, Oslo
+* [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/), Gaustadalléen 23B, Oslo
 
 ## Schedule
 
