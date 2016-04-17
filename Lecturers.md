@@ -7,7 +7,9 @@ AS | Andreas Buzh Skau | USIT, UiO
 BG | Björn Grüning | University of Freiburg, Germany
 BHM | Bjørn-Helge Mevik | USIT, UiO
 CS | Christine Stansberg | UiB (NORBIS coordinator)
+KL | Karin Lagesen | Vetrinærinstituttet / IFI, UiO
 LCT | Leon Charl du Toit | USIT, UiO
+LN | Lex Nederbragt | IBV/IFI, UiO
 ML | Martti Louhivuori | CSC, Finland
 MMW | Merete Molton Worren | IFI, UiO / OUS
 OWS | Ole Widar Saastad | USIT, UiO
