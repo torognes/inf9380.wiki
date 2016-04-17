@@ -17,6 +17,9 @@ Please see the [[Schedule]] for details.
 
 Please see the [[People]] page.
 
+### Concepts the course wants to teach
+
+Please see the [[Concepts]] page.
 
 ### Required equipment
 All students need to bring their own laptop computer.
