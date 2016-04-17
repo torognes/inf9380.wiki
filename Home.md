@@ -23,6 +23,7 @@ All students need to bring their own laptop computer. SSH Terminal is required t
 #### Useful Material
 * Victor Eijkhout: [Introduction to High-Performance Scientific Computing]
 (http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
+* [Abel User Guide](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/)
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
 #### HPC cluster account
