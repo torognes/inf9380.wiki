@@ -11,6 +11,9 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 
 Please see the [[Schedule]] for details.
 
+### Organisers and Lecturers
+
+Please see the [[Lecturers]] page.
 
 ### Required equipment
 All students need to bring their own laptop computer.
