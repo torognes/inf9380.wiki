@@ -1,6 +1,6 @@
 # Concepts
 
-Concepts the course wants to teach are listed below.
+Concepts we want to teach in the course are listed below.
 
 ### Different ways of parallelisation
 
