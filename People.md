@@ -16,4 +16,4 @@ ML | Martti Louhivuori | CSC, Finland
 MMW | Merete Molton Worren | IFI, UiO / OUS
 OWS | Ole Widar Saastad | USIT, UiO
 SR | Sabry Razick | USIT, UiO
-TR | Torbjørn Rognes | IFI, UiO
+TR | Torbjørn Rognes | IFI, UiO / OUS
