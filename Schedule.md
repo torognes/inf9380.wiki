@@ -15,7 +15,7 @@ Lecturers [indicated with initials] are listed in the next section.
 
 ### Monday 18 April 2016
 
-#### Room: Lille Auditorium, Kristen Nygaards hus
+Room: Lille Auditorium, Kristen Nygaards hus
 
 09.00-09.15 Information about NORBIS [CS]
 
@@ -27,7 +27,7 @@ Lecturers [indicated with initials] are listed in the next section.
 
 13.00-14.00 Hands on with server hardware [AA+AS]
 
-14.15-15.00 Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers. Room: Nucleus, Bikuben, Kristine Bonnevie’s building
+14.15-15.00 Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers. **Room: Nucleus, [Bikuben](http://www.mn.uio.no/ibv/om/bikuben/), [Kristine Bonnevie’s building](http://www.uio.no/om/finn-fram/omrader/blindern/bl18/)**
 
 15.30-16.45 Performance efficiency analysis [OWS]
 
