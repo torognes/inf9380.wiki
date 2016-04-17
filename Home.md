@@ -5,7 +5,7 @@ in High-Performance Computing Bioinformatics
 
 ### Dates and times
 18-22 and 25-29 April 2016, Monday-Friday 9-17 (Lunch 12-13)
-Please see the [Schedule](../Schedule) for details.
+Please see the [Schedule](Schedule) for details.
 
 ### Recommended book
 Victor Eijkhout: [Introduction to High-Performance Scientific Computing](http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
