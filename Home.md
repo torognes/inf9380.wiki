@@ -21,7 +21,7 @@ Please see the following pages for details about the course:
 All students need to bring their own laptop computer. SSH Terminal is required to [Access the HPC Cluster](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/user-account.html). Windows users should install [Putty](https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi).
 
 #### Useful Material
-* [High Performance Computing for Dummies](https://drive.google.com/file/d/1HiZqTMKZLHhQjdPniide1oaY84E_-yvmSFVbX4PMO382d2N3N-FfJJOcppf-/view)
+* Douglas Eadline: [High Performance Computing for Dummies](https://drive.google.com/file/d/1HiZqTMKZLHhQjdPniide1oaY84E_-yvmSFVbX4PMO382d2N3N-FfJJOcppf-/view)
 * Victor Eijkhout: [Introduction to High-Performance Scientific Computing](http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
 * [Abel User Guide](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/)
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
