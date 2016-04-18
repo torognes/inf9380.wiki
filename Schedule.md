@@ -70,7 +70,7 @@ Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 * Advanced indexing, I/O, and misc utilities
 * Visualisation with Python
 
-12.00-13.00 Free warm lunch in the cantina
+12.00-13.00 Free warm lunch in the canteen
 
 13.00-17.00 Programming for HPC 1 (continued) [ML]
 
@@ -106,7 +106,7 @@ Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 * Alignment, example aligners
 * Hands on
 
-12.00-13.00 Free warm lunch in the cantina
+12.00-13.00 Free warm lunch in the canteen
 
 13.00-17.00 Bioinformatics workflows (continued) [MMW]
 
