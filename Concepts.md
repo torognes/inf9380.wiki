@@ -4,29 +4,10 @@ Concepts we want to teach in the course are listed below.
 
 ### Different ways of parallelisation
 
-1) Tool internally splits parts of the job on multiple threads, shared memory
+* Thread Model
+* Message Passing Model
 
-Examples:
-* assembly
-* bwa mapping
-
-for course: script it in python
-
-2) Split the input data file, run tool each, merge results
-
-Examples:
-* mapping reads (bwa, samtools merge)
-* calling SNPs per chromosome
-* MapReduce
-
-for course: script it in python
-
-3) MPI-like: split job on non-shared memory (clusters) messaging between processes that 1) doesn’t have
-
-Example:
-* Ray assembler
-
-for the course: script it in python
+Implementation: python
 
 ### Profiling (measuring performance)
 * cpu usage
@@ -34,20 +15,15 @@ for the course: script it in python
 * disk I/O
 
 ### HPC architecture
-* single laptop
 * single server
-* cluster (abel for the course)
+* HPC cluster (Abel for the course)
 * cloud (or Amazon/Azure/Google cloud etc) cPouta for the course
 
 ### Accessing HPC infrastructure
 * interactive (ssh)
-* queueing system (PBS, SGE, Slurm) for the course: SLURM
-* qlogin
-* Galaxy (for the course: cPouta)
+* queueing system (SLURM and HTCondor) 
 
 ### Workflows
-* linear, for example shell script
-* make/snakemake (but I don’t think we should teach that)
+* sdag, arrayrun (SLURM)
 * Galaxy workflow
-* arraryrun (SLURM)
-* sdag (SLURM)
+
