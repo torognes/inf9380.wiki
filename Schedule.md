@@ -26,7 +26,7 @@ Room: Lille Auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 
 16.45-17.00 Make sure everyone has access to Abel, practical issues, etc [AA++]
 
-17.00-18.00 Pizza, with the BMI group on the 4th floor
+17.00-18.00 Pizza, with the BMI group on the 4th floor in [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/) (Go to the left/south when in the Reception).
 
 
 ### Tuesday 19 April 2016
