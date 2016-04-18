@@ -16,8 +16,7 @@ Implementation: python
 
 ### HPC architecture
 * single server
-* HPC cluster (Abel for the course)
-* cloud (or Amazon/Azure/Google cloud etc) cPouta for the course
+* HPC cluster (Traditional infrastructure and Cloud)
 
 ### Accessing HPC infrastructure
 * interactive (ssh)
