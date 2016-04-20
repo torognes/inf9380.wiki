@@ -56,7 +56,7 @@ Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 12.00-13.00 Lunch
 
-13.00-17.00 Parallel programming [TR]
+13.00-17.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
 
 ### Thursday 21 April 2016
