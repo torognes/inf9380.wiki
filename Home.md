@@ -23,6 +23,7 @@ All students need to bring their own laptop computer. SSH Terminal is required t
 #### Useful Material
 * Douglas Eadline: [High Performance Computing for Dummies](http://insidehpc.com/2012/09/free-download-hpc-for-dummies/)
 * Victor Eijkhout: [Introduction to High-Performance Scientific Computing](http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) (Free, CC-BY)
+* [Git for research]( https://github.com/leondutoit/git-for-research)
 * [Abel User Guide](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/)
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
