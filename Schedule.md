@@ -52,7 +52,7 @@ Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrad
 
 Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
-09.00-12.00 Code and data management with version control and hands-on [LCT]
+09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
 
 12.00-13.00 Lunch
 
