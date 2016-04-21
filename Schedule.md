@@ -63,7 +63,7 @@ Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
-09.00-12.00 Programming for HPC 1 [ML]
+09.00-12.00 [Programming for HPC](https://github.com/torognes/inf9380/tree/master/python-in-hpc) 1 [ML]
 
 * NumPy intro
 * Vectorized operations & broadcasting
