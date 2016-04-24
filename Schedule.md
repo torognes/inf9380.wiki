@@ -97,7 +97,7 @@ Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/g
 
 Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/)
 
-09.00-10.00 Theoretical overview of mapping and assembly [TR]
+09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
 
 10.15-12.00 Bioinformatics workflows [MMW]
 
