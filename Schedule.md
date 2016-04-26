@@ -38,8 +38,7 @@ Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrad
 * Single processor computer architecture
 * Parallel computer architecture
 * Computer arithmetic
-* Numerical linear algebra
-* High performance linear algebra
+* Managing Compute power (install and run Personal HTCondor)
 
 12.00-13.00 Lunch
 
@@ -115,13 +114,14 @@ Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 
 Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
-09.00-12.00 Parallelisation of bioinformatics tools [MMW]
+09.00-12.00 Bioinformatics workflows (continued) [MMW]
 
-* Overview of ChIP-Seq or (mi)RNA-Seq
+* Parallelization of bioinformatics tools (exercise)
+* Overview of ChIP-Seq workflow
 
 12.00-13.00 Lunch
 
-13.00-15.45 Parallelisation of bioinformatics tools (continued) [MMW]
+13.00-15.45 Bioinformatics workflows (continued) [MMW]
 
 16.00-17.00 Parallel programming with R [BHM]
 
@@ -130,19 +130,19 @@ Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrad
 
 Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
 
-09.00-12.00 Abel [SR + AA]
+09.00-12.00 Workflows on Abel [SR + AA]
 
-* SLURM queuing
-* Overview of arrayrun, srun & sdag, how to automatically run multiple slurm scripts
+* SLURM queuing system.
+* Workflow and parallelization tools: arrayrun, srun and sdag
 
 12.00-13.00 Lunch
 
-13.00-14.00 Abel (continued) [SR + AA]
+13.00-14.00 Workflows on Abel (continued) [SR + AA]
 
-14.15-17.00 Cloud computing [AA]
+14.15-17.00 Virtualization [AA]
 
-* cPouta
-* Amazon cloud
+* Virtual machines
+* Docker containers
 
 
 ### Thursday 28 April 2016
@@ -151,14 +151,14 @@ Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 09.00-12.00 Parallelize bioinformatics workflow [AA]
 
-* Example (ChIP-Seq) of how arrayrun, srun and sdag may be used on one of these workflows
+* Example (ChIP-Seq) of how arrayrun, srun and sdag may be used for parallelization
 * Hands-on
 
 12.00-13.00 Lunch
 
 13.00-14.00 Parallelize bioinformatics workflow (continued) [AA]
 
-14.15-17.00 Galaxy [BG]
+14.15-17.00 Introduction to Galaxy [BG]
 
 17.00-18.00 Pizza
 
