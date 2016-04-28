@@ -6,7 +6,7 @@ Initials | Name | Affiliation
 --- | --- | ---
 AA | Abdulrahman Azab | IFI/USIT, UiO
 AS | Andreas Buzh Skau | USIT, UiO
-BG | Björn Grüning | University of Freiburg, Germany
+BG | [Björn Grüning](https://github.com/bgruening) | University of Freiburg, Germany
 BHM | Bjørn-Helge Mevik | USIT, UiO
 CS | Christine Stansberg | UiB (NORBIS coordinator)
 KL | Karin Lagesen | Vetrinærinstituttet / IFI, UiO
