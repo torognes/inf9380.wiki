@@ -139,11 +139,10 @@ Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 13.00-14.00 Workflows on Abel (continued) [SR + AA]
 
-14.15-17.00 Virtualization [AA]
+14.15-17.00 Cloud Computing [AA]
 
-* Virtual machines
-* Docker containers
-
+* EC2
+* S3
 
 ### Thursday 28 April 2016
 
@@ -151,7 +150,11 @@ Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 09.00-12.00 Parallelize bioinformatics workflow [AA]
 
-* Example (ChIP-Seq) of how arrayrun, srun and sdag may be used for parallelization
+* MPI with SLURM
+* Hands-on
+* Docker containers
+* Hands-on
+* ChIP-Seq workflow with docker containers
 * Hands-on
 
 12.00-13.00 Lunch
