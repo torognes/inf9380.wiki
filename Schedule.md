@@ -160,6 +160,9 @@ Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 14.15-17.00 Introduction to Galaxy [BG]
 
+* We will use a prepared VM during the workshop. Please install [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html)
+* The tutorial we will teach is available [here](http://planemo.readthedocs.io/en/latest/writing_appliance.html#building-galaxy-tools-using-the-planemo-appliance)
+
 17.00-18.00 Pizza
 
 
