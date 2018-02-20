@@ -47,7 +47,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 ### Wednesday 18 April 2018
 
-Room: Auditorium *2269 Python*, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+Room: Auditorium **2269 Python**, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
 09.00-12.00 Programming for HPC 1 [ML+JE]
 
@@ -125,7 +125,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 ### Wednesday 25 April 2018
 
-Room: *Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)*
+Room: **Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)**
 
 09.00-12.00 Bioinformatics workflows (continued) [AS]
 
