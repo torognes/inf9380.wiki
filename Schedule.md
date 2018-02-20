@@ -1,14 +1,19 @@
 # Schedule
 
-The course is scheduled from Monday to Friday 18-22 and 25-29 April, from 09.00 to 17.00. Lunch will be from 12.00 to 13.00 every day.
+The course is scheduled from Monday 16 April to Friday 27 April (except for the weekend), from 09.00 to 17.00. Lunch from 12.00 to 13.00 every day.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
+The course will be held in auditorium 1416 Smalltalk in [Ole-Johan Dahl's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) on all days except Wednesdays. On Wednesday 18 April the course will be held in auditorium 2269 Python in Ole-Johan Dahl's building, while on Wednesday 25 April the course will be held in the Large auditorium in the neighbouring [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/).
+
+The schedule below is preliminary; there might be some changes.
+
+
 ## Week 1
 
-### Monday 18 April 2016
+### Monday 16 April 2018
 
-Room: Lille Auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/)
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
 09.00-09.15 Information about NORBIS [CS]
 
@@ -18,68 +23,40 @@ Room: Lille Auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/om
 
 12.00-13.00 Lunch
 
-13.00-14.00 Hands on with server hardware [AA+AS]
+13.00-14.00 Hands on with server hardware [AA+ABS]
 
-14.15-15.00 [Guest lecture “Towards Perfect de novo DNA Sequencing” by Gene Myers](http://www.mn.uio.no/english/research/about/centre-focus/digital-life-norway/). **Room: Nucleus, [Bikuben](http://www.mn.uio.no/ibv/om/bikuben/), [Kristine Bonnevie’s building](http://www.uio.no/om/finn-fram/omrader/blindern/bl18/)**
-
-15.30-16.45 Performance efficiency analysis [OWS]
+14.15-16.45 High performance scientific computing [AA]
 
 16.45-17.00 Make sure everyone has access to Abel, practical issues, etc [AA++]
 
-17.00-18.00 Pizza, with the BMI group on the 4th floor in [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/) (Go to the left/south when in the Reception).
+17.00-18.00 Pizza with the BMI group, kitchen, floor 4 in Ole-Johan Dahl's building (go to the left/south when in the reception).
 
 
-### Tuesday 19 April 2016
+### Tuesday 17 April 2018
 
-Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 High performance scientific computing [AA]
-
-* Single processor computer architecture
-* Parallel computer architecture
-* Computer arithmetic
-* Managing Compute power (install and run Personal HTCondor)
+09.00-12.00 High performance scientific computing (continued) [AA]
 
 12.00-13.00 Lunch
 
-13.00-16.00 High performance scientific computing (continued) [AA]
+13.15-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
-16.00-17.00 Guided Abel tour [AS]
-
-
-### Wednesday 20 April 2016
-
-Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
-
-09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
-
-12.00-13.00 Lunch
-
-13.00-17.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
+16.00-17.00 Guided Abel tour [ABS]
 
 
-### Thursday 21 April 2016
+### Wednesday 18 April 2018
 
-Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
+Room: Auditorium *2269 Python*, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 [Programming for HPC](https://github.com/torognes/inf9380/tree/master/python-in-hpc) 1 [ML]
+09.00-12.00 Programming for HPC 1 [ML+JE]
+
+Wednesday to Friday this week will be similar to that described [here](https://events.prace-ri.eu/event/669/).
 
 * NumPy intro
 * Vectorized operations & broadcasting
 * Advanced indexing, I/O, and misc utilities
 * Visualisation with Python
-
-12.00-13.00 Free warm lunch in the canteen
-
-13.00-17.00 Programming for HPC 1 (continued) [ML]
-
-
-### Friday 22 April 2016
-
-Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
-
-09.00-12.00 Programming for HPC 2 [ML]
-
 * Introduction to MPI
 * Mpi4py
 * Multiprocessing, i.e. process-based "threading"
@@ -87,48 +64,81 @@ Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/g
 
 12.00-13.00 Lunch
 
-13.00-17.00 Programming for HPC 2 (continued) [ML]
+13.00-17.00 Programming for HPC 1 (continued) [ML+JE]
+
+
+### Thursday 19 April 2018
+
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+
+09.00-12.00 Programming for HPC 2 [ML+JE]
+
+12.00-13.00 Lunch
+
+13.00-17.00 Programming for HPC 2 (continued) [ML+JE]
+
+
+### Friday 20 April 2018
+
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+
+09.00-12.00 Programming for HPC 3 [ML+JE]
+
+12.00-13.00 Lunch
+
+13.00-17.00 Programming for HPC 3 (continued) [ML+JE]
+
 
 
 ## Week 2
 
-### Monday 25 April 2016
+### Monday 23 April 2018
 
-Room: Lille auditorium, [Kristen Nygaards hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga04/)
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
-
-10.15-12.00 Bioinformatics workflows [MMW]
-
-* Introduction to bioinformatics tools and workflows  
-* Overview of Variant-Calling Workflow (using GATK)
-* Alignment, example aligners
-* Hands on
-
-12.00-13.00 Free warm lunch in the canteen
-
-13.00-17.00 Bioinformatics workflows (continued) [MMW]
-
-
-### Tuesday 26 April 2016
-
-Room: 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
-
-09.00-12.00 Bioinformatics workflows (continued) [MMW]
-
-* Parallelization of bioinformatics tools (exercise)
-* Overview of ChIP-Seq workflow
+09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
 
 12.00-13.00 Lunch
 
-13.00-15.45 Bioinformatics workflows (continued) [MMW]
+13.00-15.00 Performance efficiency analysis []
+
+15.15-17.00 Introduction to Galaxy [AA]
+
+
+### Tuesday 24 April 2018
+
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+
+09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
+
+10.15-12.00 Bioinformatics workflows [AS]
+
+* Introduction to bioinformatics tools and workflows  
+* Overview of RNA-Seq
+* Hands on
+* Parallelization of bioinformatics tools (exercise)
+
+12.00-13.00 Lunch
+
+13.00-17.00 Bioinformatics workflows (continued) [AS]
+
+
+### Wednesday 25 April 2018
+
+Room: *Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)*
+
+09.00-12.00 Bioinformatics workflows (continued) [AS]
+
+12.00-13.00 Lunch
+
+13.00-15.45 Bioinformatics workflows (continued) [AS]
 
 16.00-17.00 Parallel programming with R [BHM]
 
 
-### Wednesday 27 April 2016
+### Thursday 26 April 2018
 
-Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
 09.00-12.00 Workflows on Abel [SR + AA]
 
@@ -141,49 +151,25 @@ Room: 2465 Prolog, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/
 
 14.15-17.00 Cloud Computing [AA]
 
-* EC2
-* S3
+17.00-20.00 Dinner at restaurant
 
-### Thursday 28 April 2016
 
-Room: 2452 Pascal, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
+### Friday 27 April 2018
 
-09.00-12.00 Parallelize bioinformatics workflow [AA]
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+
+09.00-12.00 Parallelizing bioinformatics workflows [AA]
 
 * MPI with SLURM
 * Hands-on
 * Docker containers
 * Hands-on
-* ChIP-Seq workflow with docker containers
+* Bioinformatics workflow with docker containers
 * Hands-on
 
 12.00-13.00 Lunch
 
-13.00-14.00 Parallelize bioinformatics workflow (continued) [AA]
-
-14.15-17.00 Introduction to Galaxy [BG]
-
-* We will use a prepared VM during the workshop. Please install [VirtualBox](http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html)
-* The tutorial we will teach is available [here](http://planemo.readthedocs.io/en/latest/writing_appliance.html#building-galaxy-tools-using-the-planemo-appliance)
-
-
-17.00-18.00 Pizza
-
-
-### Friday 29 April 2016
-
-Room: 1456 Shell, [Ole-Johan Dahls hus](http://www.uio.no/om/finn-fram/omrader/gaustad/ga06/)
-
-09.00-12.00 Galaxy [BG]
-
-* Galaxy tools and workflows (based on planemo)
-* Installing own Galaxy
-* Galaxy split-merge enabled tools
-* Toolshed installation
-
-12.00-13.00 Lunch
-
-13.00-16.30 Galaxy (continued) [BG]
+13.00-16.30 Parallelizing bioinformatics workflows (continued) [AA]
 
 16.30-17.00 Course evaluation
 
