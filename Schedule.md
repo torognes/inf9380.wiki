@@ -49,7 +49,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 Room: Auditorium **2269 Python**, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 Programming for HPC 1 [ML+JE]
+09.00-12.00 Programming for HPC [ML+JE]
 
 Wednesday to Friday this week will be similar to that described [here](https://events.prace-ri.eu/event/669/).
 
@@ -64,29 +64,29 @@ Wednesday to Friday this week will be similar to that described [here](https://e
 
 12.00-13.00 Lunch
 
-13.00-17.00 Programming for HPC 1 (continued) [ML+JE]
+13.00-17.00 Programming for HPC (continued) [ML+JE]
 
 
 ### Thursday 19 April 2018
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 Programming for HPC 2 [ML+JE]
+09.00-12.00 Programming for HPC (continued) [ML+JE]
 
 12.00-13.00 Lunch
 
-13.00-17.00 Programming for HPC 2 (continued) [ML+JE]
+13.00-17.00 Programming for HPC (continued) [ML+JE]
 
 
 ### Friday 20 April 2018
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 Programming for HPC 3 [ML+JE]
+09.00-12.00 Programming for HPC (continued) [ML+JE]
 
 12.00-13.00 Lunch
 
-13.00-17.00 Programming for HPC 3 (continued) [ML+JE]
+13.00-17.00 Programming for HPC (continued) [ML+JE]
 
 
 
