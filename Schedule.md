@@ -116,7 +116,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 * Introduction to bioinformatics tools and workflows  
 * Overview of RNA-Seq
 * Hands on
-* Parallelization of bioinformatics tools (exercise)
+* Parallelization of bioinformatics tools
 
 12.00-13.00 Lunch
 
@@ -131,9 +131,9 @@ Room: **Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english
 
 12.00-13.00 Lunch
 
-13.00-15.45 Bioinformatics workflows (continued) [AS]
+13.00-14.45 Bioinformatics workflows (continued) [AS]
 
-16.00-17.00 Parallel programming with R [BHM]
+15.00-17.00 Parallel programming with R [BHM]
 
 
 ### Thursday 26 April 2018
