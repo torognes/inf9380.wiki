@@ -4,7 +4,7 @@
 [INF9380](http://www.uio.no/studier/emner/matnat/ifi/INF9380/) /
 [NORBIS](http://norbis.w.uib.no/activities/courses/high-performance-computing-in-bioinformatics-2/)
 
-This is a course organised at the [University of Oslo](http://www.uio.no/) and funded by [NORBIS](http://www.norbis.no/).
+This is a course organised at the [University of Oslo](http://www.uio.no/) and funded by [NORBIS](https://norbis.w.uib.no).
 
 ## Course details
 
