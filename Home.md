@@ -18,7 +18,7 @@ Please see the following pages for details about the course:
 * [[Meals]]
 
 #### Required equipment
-All students need to bring their own laptop computer. SSH Terminal is required to [Access the HPC Cluster](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/user-account.html). Windows users should install [Putty](https://the.earth.li/~sgtatham/putty/latest/x86/putty-0.67-installer.msi).
+All students need to bring their own laptop computer. SSH Terminal is required to [Access the HPC Cluster](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/user-account.html). Windows users should install [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 
 #### Useful Material
 * Douglas Eadline: [High Performance Computing for Dummies](http://insidehpc.com/2012/09/free-download-hpc-for-dummies/)
