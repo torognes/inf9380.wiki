@@ -100,7 +100,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 12.00-13.00 Lunch
 
-13.00-15.00 Performance efficiency analysis []
+13.00-15.00 Performance efficiency analysis [OWS]
 
 15.15-17.00 Introduction to Galaxy [AA]
 
