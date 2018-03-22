@@ -114,7 +114,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 10.15-12.00 Bioinformatics workflows [AS]
 
 * Introduction to bioinformatics tools and workflows  
-* Overview of RNA-Seq
+* Overview of variant calling
 * Hands on
 * Parallelization of bioinformatics tools
 
