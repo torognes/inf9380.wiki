@@ -42,7 +42,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.15-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
-16.00-17.00 Guided Abel tour [ABS]
+16.00-17.00 Guided Abel tour [SR++]
 
 
 ### Wednesday 18 April 2018
