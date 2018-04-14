@@ -140,14 +140,14 @@ Room: **Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 Workflows on Abel [SR + AA]
+09.00-12.00 Job management on Abel [SR]
 
 * SLURM queuing system.
-* Workflow and parallelization tools: arrayrun, srun and sdag
+* Parallelization tools: arrayrun and srun
 
 12.00-13.00 Lunch
 
-13.00-14.00 Workflows on Abel (continued) [SR + AA]
+13.00-14.00 Workflows on Abel [AA]
 
 14.15-17.00 Cloud Computing [AA]
 
