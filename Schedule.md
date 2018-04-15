@@ -152,7 +152,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.00-14.00 Workflows on Abel [AA]
 
-14.15-17.00 Cloud Computing [AA]
+14.15-17.00 Cloud and High-Throughput Computing [AA]
 
 17.00-20.00 Dinner at restaurant
 
