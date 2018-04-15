@@ -19,7 +19,10 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 09.15-10.00 Introduction to the course [AA]
 
-10.15-12.00 Introduction to High Performance Computing [AA]
+10.15-12.00 Computer Arithmetic [AA]
+
+* Presentation
+* Hands-on
 
 12.00-13.00 Lunch
 
