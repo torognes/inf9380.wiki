@@ -26,7 +26,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 12.00-13.00 Lunch
 
-13.00-14.00 Hands on with server hardware [AA+ABS]
+13.00-14.00 Hands on with server hardware [ABS]
 
 14.15-16.45 High performance scientific computing [AA]
 
