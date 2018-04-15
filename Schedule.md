@@ -28,7 +28,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.00-14.00 Hands on with server hardware [ABS]
 
-14.15-16.45 High performance scientific computing [AA]
+14.15-16.45 Computer Architecture [AA]
 
 16.45-17.00 Make sure everyone has access to Abel, practical issues, etc [AA++]
 
@@ -39,7 +39,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 High performance scientific computing (continued) [AA]
+09.00-12.00 High performance scientific computing [AA]
 
 12.00-13.00 Lunch
 
