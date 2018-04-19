@@ -154,7 +154,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 14.15-17.00 Cloud and High-Throughput Computing [AA]
 
-17.00-20.00 Dinner at restaurant
+18.00-20.00 Dinner at restaurant
 
 
 ### Friday 27 April 2018
