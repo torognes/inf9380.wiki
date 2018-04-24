@@ -105,7 +105,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.00-15.00 Performance efficiency analysis [OWS]
 
-15.15-17.00 Install your own cluster, HTCondor [AA]
+15.15-17.00 Install a personal HTCondor cluster [AA]
 
 
 ### Tuesday 24 April 2018
