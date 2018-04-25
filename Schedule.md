@@ -165,17 +165,19 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 * MPI with SLURM
 * Hands-on
-* Singularity containers on Abel
+* Singularity containers on Slurm (Abel)
 * Hands-on
 
 12.00-13.00 Lunch
 
-13.00-16.30 Parallelizing bioinformatics workflows (continued) [AA]
+13.00-15.00 Parallelizing bioinformatics workflows (continued) [AA]
 
-* Bioinformatics workflow with Singularity containers on Abel
+* Bioinformatics workflow with Singularity containers on Slurm (Abel)
 * Hands-on
-* Bioinformatics workflow with Singularity containers on HTCondor
+* Bioinformatics workflow with Docker containers on HTCondor
 * Hands-on
+
+15.00-16.30 Advanced HTCondor options [AA]
 
 16.30-17.00 Course evaluation
 
