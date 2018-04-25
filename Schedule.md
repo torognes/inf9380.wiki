@@ -134,7 +134,7 @@ Room: **Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english
 
 12.00-13.00 Lunch
 
-13.00-14.45 Bioinformatics workflows (continued) [AS]
+13.00-14.45 Docker containers and containerized Bioinformatics tools [AA]
 
 15.00-17.00 Parallel programming with R [BHM]
 
@@ -152,7 +152,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.00-14.00 Workflows on Abel [AA]
 
-14.15-17.00 Cloud and High-Throughput Computing [AA]
+14.15-17.00 Bioinformatics workflows (continued) [AS]
 
 18.00-20.00 Dinner at restaurant
 
@@ -165,14 +165,17 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 * MPI with SLURM
 * Hands-on
-* Docker containers
-* Hands-on
-* Bioinformatics workflow with docker containers
+* Singularity containers on Abel
 * Hands-on
 
 12.00-13.00 Lunch
 
 13.00-16.30 Parallelizing bioinformatics workflows (continued) [AA]
+
+* Bioinformatics workflow with Singularity containers on Abel
+* Hands-on
+* Bioinformatics workflow with Singularity containers on HTCondor
+* Hands-on
 
 16.30-17.00 Course evaluation
 
