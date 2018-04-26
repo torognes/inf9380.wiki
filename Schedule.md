@@ -161,23 +161,25 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 Parallelizing bioinformatics workflows [AA]
+09.00-11.30 Bioinformatics workflows on HPC systems [AA]
 
 * MPI with SLURM
 * Hands-on
 * Singularity containers on Slurm (Abel)
 * Hands-on
 
-12.00-13.00 Lunch
+11.30-12.00 Coffee break
 
-13.00-15.00 Parallelizing bioinformatics workflows (continued) [AA]
+12.00-13.30 Bioinformatics workflows on HPC systems (continued) [AA]
 
 * Bioinformatics workflow with Singularity containers on Slurm (Abel)
 * Hands-on
 * Bioinformatics workflow with Docker containers on HTCondor
 * Hands-on
 
-15.00-16.30 Advanced HTCondor options [AA]
+13:30-14:30 Lunch
+
+14.30-16.30 Advanced HTCondor options [AA]
 
 16.30-17.00 Course evaluation
 
