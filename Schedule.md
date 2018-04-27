@@ -178,6 +178,6 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 * Bioinformatics workflow with Docker containers on HTCondor
 * Hands-on
 
-16.30-17.00 Course evaluation
+16.30-17.00 [Course evaluation](https://skjema.uio.no/norbis2018)
 
 Good bye!
