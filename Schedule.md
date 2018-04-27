@@ -163,11 +163,11 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 09.00-10.30 Singularity containers on Slurm (Abel) [AA]
 
-10.30-11.30 Advanced HTCondor options [AA]
+10.30-11.30 Introduction to cloud computing [AA]
 
 11.30-12.00 Coffee break
 
-12.00-13.30 Introduction to cloud computing [AA]
+12.00-13.30 Advanced HTCondor options [AA]
 
 13:30-14:30 Lunch
 
