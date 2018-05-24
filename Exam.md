@@ -1,7 +1,7 @@
 # Exam
 
-The exam will be a practical student project (home exam) with hand-in of a written report. The exam may be written in English or Norwegian. Grades are awarded on a pass/fail scale.
+The exam will be a practical student project (home exam) with hand-in of a written report. The exam may be written in English or Norwegian. Grades are awarded on a pass/fail scale for PhD students (INF9380) and on scale from A to F for master students (INF5380).
 
-The exam will be given in week 20 and there will be a two week deadline.
+The exam has been distributed by email and must be submitted by Wednesday 6 June 2018 at 17.00.
 
-More information about the exam will be available later.
+Please contact Torbjørn regarding any issues with the exam. Contact Abdulrahman if you lack access to Abel or a VM.
