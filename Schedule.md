@@ -1,21 +1,21 @@
 # Schedule
 
-The course is scheduled from Monday 16 April to Friday 27 April (except for the weekend), from 09.00 to 17.00. Lunch from 12.00 to 13.00 every day.
+The course is scheduled from Monday 23 March to Friday 3 April 2020 (except for the weekend), from 09.00 to 17.00. Lunch from 12.00 to 13.00.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
-The course will be held in auditorium 1416 Smalltalk in [Ole-Johan Dahl's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) on all days except Wednesdays. On Wednesday 18 April the course will be held in auditorium 2269 Python in Ole-Johan Dahl's building, while on Wednesday 25 April the course will be held in the Large auditorium in the neighbouring [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/).
+The course will be held in auditorium 1416 Smalltalk in [Ole-Johan Dahl's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) on Mondays, Tuesday and Wednesdays. On Thursdays and Fridays the course will be held in the Large auditorium in the neighbouring [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/).
 
-The schedule below is preliminary; there might be some changes.
+The schedule below is very preliminary; there will be changes.
 
 
 ## Week 1
 
-### Monday 16 April 2018
+### Monday 23 March 2020
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-09.15 Information about NORBIS [CS]
+09.00-09.15 Information about NORBIS
 
 09.15-10.00 Introduction to the course [AA]
 
@@ -30,12 +30,12 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 14.15-16.45 Computer Architecture [AA]
 
-16.45-17.00 Make sure everyone has access to Abel, practical issues, etc [AA++]
+16.45-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
-17.00-18.00 Pizza with the BMI group, kitchen, floor 4 in Ole-Johan Dahl's building (go to the left/south when in the reception).
+17.00-18.00 Pizza
 
 
-### Tuesday 17 April 2018
+### Tuesday 24 March 2020
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
@@ -45,14 +45,14 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.15-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
-16.00-17.00 Guided Abel tour [SR++]
+16.00-17.00 Guided HPC hardware facilities tour [SR++]
 
 
-### Wednesday 18 April 2018
+### Wednesday 25 March 2020
 
-Room: Auditorium **2269 Python**, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
-09.00-12.00 Programming for HPC [ML+JE]
+09.00-12.00 Programming for HPC [??]
 
 Wednesday to Friday this week will be similar to that described [here](https://events.prace-ri.eu/event/669/).
 
@@ -67,35 +67,35 @@ Wednesday to Friday this week will be similar to that described [here](https://e
 
 12.00-13.00 Lunch
 
-13.00-17.00 Programming for HPC (continued) [ML+JE]
+13.00-17.00 Programming for HPC (continued) [??]
 
 
-### Thursday 19 April 2018
+### Thursday 26 March 2020
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
 
-09.00-12.00 Programming for HPC (continued) [ML+JE]
-
-12.00-13.00 Lunch
-
-13.00-17.00 Programming for HPC (continued) [ML+JE]
-
-
-### Friday 20 April 2018
-
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
-
-09.00-12.00 Programming for HPC (continued) [ML+JE]
+09.00-12.00 Programming for HPC (continued) [??]
 
 12.00-13.00 Lunch
 
-13.00-17.00 Programming for HPC (continued) [ML+JE]
+13.00-17.00 Programming for HPC (continued) [??]
+
+
+### Friday 27 March 2020
+
+Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
+
+09.00-12.00 Programming for HPC (continued) [??]
+
+12.00-13.00 Lunch
+
+13.00-17.00 Programming for HPC (continued) [??]
 
 
 
 ## Week 2
 
-### Monday 23 April 2018
+### Monday 30 March 2020
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
@@ -108,7 +108,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 15.15-17.00 Install a personal HTCondor cluster [AA]
 
 
-### Tuesday 24 April 2018
+### Tuesday 31 March 2020
 
 Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
@@ -126,9 +126,9 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 13.00-17.00 Bioinformatics workflows (continued) [AS]
 
 
-### Wednesday 25 April 2018
+### Wednesday 1 April 2020
 
-Room: **Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)**
+Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
 09.00-12.00 Bioinformatics workflows (continued) [AS]
 
@@ -139,18 +139,18 @@ Room: **Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english
 15.00-17.00 Parallel programming with R [BHM]
 
 
-### Thursday 26 April 2018
+### Thursday 2 April 2020
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
 
-09.00-12.00 Job management on Abel [SR]
+09.00-12.00 Job management [SR]
 
 * SLURM queuing system.
 * Parallelization tools: arrayrun and srun
 
 12.00-13.00 Lunch
 
-13.00-14.00 Workflows on Abel [AA]
+13.00-14.00 Workflows [AA]
 
 14.15-17.00 Bioinformatics workflows (continued) [AS]
 
@@ -159,9 +159,9 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 ### Friday 27 April 2018
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
 
-09.00-10.30 Singularity containers on Slurm (Abel) [AA]
+09.00-10.30 Singularity containers on Slurm [AA]
 
 10.30-11.30 Introduction to cloud computing [AA]
 
@@ -173,11 +173,11 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 14.30-16.30 Bioinformatics workflows on HPC systems (continued) [AA]
 
-* Bioinformatics workflow with Singularity containers on Slurm (Abel)
+* Bioinformatics workflow with Singularity containers on Slurm
 * Hands-on
 * Bioinformatics workflow with Docker containers on HTCondor
 * Hands-on
 
-16.30-17.00 [Course evaluation](https://skjema.uio.no/norbis2018)
+16.30-17.00 Course evaluation
 
 Good bye!
