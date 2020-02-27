@@ -32,8 +32,6 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 16.45-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
-17.00-18.00 Pizza
-
 
 ### Tuesday 24 March 2020
 
@@ -153,8 +151,6 @@ Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/a
 13.00-14.00 Workflows [AA]
 
 14.15-17.00 Bioinformatics workflows (continued) [AS]
-
-18.00-20.00 Dinner at restaurant
 
 
 ### Friday 27 April 2018
