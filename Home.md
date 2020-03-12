@@ -6,6 +6,19 @@
 
 This is a course organised at the [University of Oslo](http://www.uio.no/) and funded by [NORBIS](https://norbis.w.uib.no).
 
+## IMPORTANT NEWS - TEACHING ON CAMPUS CANCELLED
+
+This course cannot be carried out as planned.
+
+UiO is [closing all teaching](https://www.uio.no/english/about/hse/coronavirus/news/from-tomorrow-uio-will-hold-courses-digitally.html) on campus from Friday 13 March 2020 and onwards to reduce the spread of the Corona virus.
+
+There will therefore be no teaching in this course on campus in Oslo in the planned period (23 March to 3 April).
+
+We are currently considering if we can provide this course in an online / digital form or if it needs to be postponed.
+
+Do not hesitate to contact [Torbjørn Rognes](https://www.mn.uio.no/ifi/english/people/aca/torognes/) if you have any questions about the course.
+
+
 ## Course details
 
 Please see the following pages for details about the course:
