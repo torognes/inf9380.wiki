@@ -1,5 +1,21 @@
 # Schedule
 
+## IMPORTANT NEWS - TEACHING ON CAMPUS CANCELLED
+
+This course cannot be carried out as planned.
+
+UiO is [closing all teaching](https://www.uio.no/english/about/hse/coronavirus/news/from-tomorrow-uio-will-hold-courses-digitally.html) on campus from Friday 13 March 2020 and onwards to reduce the spread of the Corona virus.
+
+There will therefore be no teaching in this course on campus in Oslo in the planned period (23 March to 3 April).
+
+We are currently considering if we can provide this course in an online / digital form or if it needs to be postponed.
+
+Do not hesitate to contact [Torbjørn Rognes](https://www.mn.uio.no/ifi/english/people/aca/torognes/) if you have any questions about the course.
+
+
+
+## Old schedule
+
 The course is scheduled from Monday 23 March to Friday 3 April 2020 (except for the weekend), from 09.00 to 17.00. Lunch from 12.00 to 13.00.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
