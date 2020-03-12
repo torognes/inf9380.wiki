@@ -42,7 +42,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 12.00-13.00 Lunch
 
-13.00-14.00 Hands on with server hardware [ABS]
+~~13.00-14.00 Hands on with server hardware [ABS]~~
 
 14.15-16.45 Computer Architecture [AA]
 
@@ -59,7 +59,7 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 13.15-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
-16.00-17.00 Guided HPC hardware facilities tour [SR++]
+~~16.00-17.00 Guided HPC hardware facilities tour [SR++]~~
 
 
 ### Wednesday 25 March 2020
