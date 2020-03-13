@@ -49,7 +49,7 @@ The schedule below is very preliminary; there will be changes.
 
 ### Wednesday 25 March 2020
 
-09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
+09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR] (should be extended to 2 hours)
 
 10.15-12.00 Bioinformatics workflows [AS]
 
