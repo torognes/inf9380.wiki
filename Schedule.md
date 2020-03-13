@@ -11,7 +11,7 @@ Do not hesitate to contact [Torbjørn Rognes](https://www.mn.uio.no/ifi/english/
 
 ## Schedule
 
-The course is scheduled from Monday 23 March to Friday 3 April 2020 (except for the weekend), from 09.00 to 17.00.
+The course is scheduled from Monday 23 March to Friday 3 April 2020.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
@@ -24,7 +24,7 @@ The schedule below is very preliminary; there will be changes.
 
 09.00-09.10 Information about NORBIS
 
-09.10-10.00 Introduction to the course [AA & DS]
+09.10-10.00 Introduction to the course [AA]
 
 10.15-12.00 Computer Arithmetic [AA & DS]
 
@@ -33,9 +33,9 @@ The schedule below is very preliminary; there will be changes.
 
 12.00-13.00 Break
 
-14.15-16.45 Computer Architecture [AA & DS]
+13.00-15.30 Computer Architecture [AA & DS]
 
-16.45-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
+15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
 
 ### Tuesday 24 March 2020
@@ -44,62 +44,10 @@ The schedule below is very preliminary; there will be changes.
 
 12.00-13.00 Break
 
-13.00-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
+13.00-16.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
 
 ### Wednesday 25 March 2020
-
-09.00-12.00 Programming for HPC [??]
-
-Wednesday to Friday this week will be similar to that described [here](https://events.prace-ri.eu/event/669/).
-
-* NumPy intro
-* Vectorized operations & broadcasting
-* Advanced indexing, I/O, and misc utilities
-* Visualisation with Python
-* Introduction to MPI
-* Mpi4py
-* Multiprocessing, i.e. process-based "threading"
-* C-extensions
-
-12.00-13.00 Break
-
-13.00-17.00 Programming for HPC (continued) [??]
-
-
-### Thursday 26 March 2020
-
-09.00-12.00 Programming for HPC (continued) [??]
-
-12.00-13.00 Break
-
-13.00-17.00 Programming for HPC (continued) [??]
-
-
-### Friday 27 March 2020
-
-09.00-12.00 Programming for HPC (continued) [??]
-
-12.00-13.00 Break
-
-13.00-17.00 Programming for HPC (continued) [??]
-
-
-
-## Week 2
-
-### Monday 30 March 2020
-
-09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
-
-12.00-13.00 Break
-
-13.00-15.00 Performance efficiency analysis [OWS]
-
-15.15-17.00 Install a personal HTCondor cluster [AA]
-
-
-### Tuesday 31 March 2020
 
 09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
 
@@ -115,15 +63,60 @@ Wednesday to Friday this week will be similar to that described [here](https://e
 13.00-17.00 Bioinformatics workflows (continued) [AS]
 
 
-### Wednesday 1 April 2020
+### Thursday 26 March 2020
 
 09.00-12.00 Bioinformatics workflows (continued) [AS]
 
 12.00-13.00 Break
 
-13.00-14.45 Docker containers and containerized Bioinformatics tools [AA]
+13.00-14.45 Bioinformatics workflows (continued) [AS]
 
 15.00-17.00 Parallel programming with R [BHM]
+
+
+### Friday 27 March 2020
+
+09.00-12.00 Cloud computing and MPC [MP]
+
+12.00-13.00 Break
+
+13.00-17.00 Cloud computing and MPC (Continued) [MP]
+
+
+## Week 2
+
+### Monday 30 March 2020
+
+09.00-12.00 Programming for HPC [OWS & MK]
+
+* OpenMP
+* MPI
+* ...
+
+12.00-13.00 Break
+
+13.00-17.00 Programming for HPC (continued) [OWS & MK]
+
+
+### Tuesday 31 March 2020
+
+09.00-12.00 Programming for HPC (continued) [OWS & MK]
+
+12.00-13.00 Break
+
+13.00-17.00 Programming for HPC (continued) [OWS & MK]
+
+
+### Wednesday 1 April 2020
+
+09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
+
+12.00-13.00 Break
+
+13.00-15.00 Performance efficiency analysis [OWS]
+
+15.15-17.00 Install a personal HTCondor cluster [AA]
+
 
 
 ### Thursday 2 April 2020
@@ -137,26 +130,24 @@ Wednesday to Friday this week will be similar to that described [here](https://e
 
 13.00-14.00 Workflows [AA]
 
-14.15-17.00 Bioinformatics workflows (continued) [AS]
+14.15-16.00 Docker containers and containerised Bioinformatics tools [AA]
 
 
 ### Friday 3 April 2020
 
 09.00-10.30 Singularity containers on Slurm [AA]
 
-10.30-11.30 Introduction to cloud computing [AA]
+11.00-12.00 Introduction to cloud computing [AA]
 
-11.30-12.00 Break
+12.00-13.00 Break
 
-12.00-13.30 Advanced HTCondor options [AA]
+13.00-14.30 Advanced HTCondor options [AA]
 
-13:30-14:30 Break
-
-14.30-16.30 Bioinformatics workflows on HPC systems (continued) [AA]
+14.45-16.45 Bioinformatics workflows on HPC systems (continued) [AA]
 
 * Bioinformatics workflow with Singularity containers on Slurm
 * Hands-on
 * Bioinformatics workflow with Docker containers on HTCondor
 * Hands-on
 
-16.30-17.00 Course evaluation
+16.45-17.00 Course evaluation
