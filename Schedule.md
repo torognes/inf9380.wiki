@@ -8,19 +8,15 @@ UiO is [closing all teaching](https://www.uio.no/english/about/hse/coronavirus/n
 
 There will therefore be no teaching in this course on campus in Oslo in the planned period (23 March to 3 April).
 
-We are currently considering if we can provide this course in an online / digital form or if it needs to be postponed.
+We plan to provide the course in an online / digital form using various means. There will probably be some lectures using video conferencing facilities, some recorded lectures, some self study of lecture presentations etc. We'll do our best.
 
 Do not hesitate to contact [Torbjørn Rognes](https://www.mn.uio.no/ifi/english/people/aca/torognes/) if you have any questions about the course.
 
+## Schedule
 
-
-## Old schedule
-
-The course is scheduled from Monday 23 March to Friday 3 April 2020 (except for the weekend), from 09.00 to 17.00. Lunch from 12.00 to 13.00.
+The course is scheduled from Monday 23 March to Friday 3 April 2020 (except for the weekend), from 09.00 to 17.00.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
-
-The course will be held in auditorium 1416 Smalltalk in [Ole-Johan Dahl's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) on Mondays, Tuesday and Wednesdays. On Thursdays and Fridays the course will be held in the Large auditorium in the neighbouring [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/).
 
 The schedule below is very preliminary; there will be changes.
 
@@ -29,42 +25,32 @@ The schedule below is very preliminary; there will be changes.
 
 ### Monday 23 March 2020
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+09.00-09.10 Information about NORBIS
 
-09.00-09.15 Information about NORBIS
+09.10-10.00 Introduction to the course [AA & DS]
 
-09.15-10.00 Introduction to the course [AA]
-
-10.15-12.00 Computer Arithmetic [AA]
+10.15-12.00 Computer Arithmetic [AA & DS]
 
 * Presentation
 * [Hands-on](https://logic.ly/)
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
-~~13.00-14.00 Hands on with server hardware [ABS]~~
-
-14.15-16.45 Computer Architecture [AA]
+14.15-16.45 Computer Architecture [AA & DS]
 
 16.45-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
 
 ### Tuesday 24 March 2020
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
+09.00-12.00 High performance scientific computing [AA & DS]
 
-09.00-12.00 High performance scientific computing [AA]
+12.00-13.00 Break
 
-12.00-13.00 Lunch
-
-13.15-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
-
-~~16.00-17.00 Guided HPC hardware facilities tour [SR++]~~
+13.00-16.00 [Parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
 
 ### Wednesday 25 March 2020
-
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
 09.00-12.00 Programming for HPC [??]
 
@@ -79,29 +65,25 @@ Wednesday to Friday this week will be similar to that described [here](https://e
 * Multiprocessing, i.e. process-based "threading"
 * C-extensions
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-17.00 Programming for HPC (continued) [??]
 
 
 ### Thursday 26 March 2020
 
-Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
-
 09.00-12.00 Programming for HPC (continued) [??]
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-17.00 Programming for HPC (continued) [??]
 
 
 ### Friday 27 March 2020
 
-Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
-
 09.00-12.00 Programming for HPC (continued) [??]
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-17.00 Programming for HPC (continued) [??]
 
@@ -111,11 +93,9 @@ Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/a
 
 ### Monday 30 March 2020
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
-
 09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-15.00 Performance efficiency analysis [OWS]
 
@@ -123,8 +103,6 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 
 ### Tuesday 31 March 2020
-
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
 
 09.00-10.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
 
@@ -135,18 +113,16 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 * Hands on
 * Parallelization of bioinformatics tools
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-17.00 Bioinformatics workflows (continued) [AS]
 
 
 ### Wednesday 1 April 2020
 
-Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english/about/getting-around/areas/gaustad/ga06/)
-
 09.00-12.00 Bioinformatics workflows (continued) [AS]
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-14.45 Docker containers and containerized Bioinformatics tools [AA]
 
@@ -155,33 +131,29 @@ Room: Auditorium 1416 Smalltalk, [Ole-Johan Dahls hus](http://www.uio.no/english
 
 ### Thursday 2 April 2020
 
-Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
-
 09.00-12.00 Job management [SR]
 
 * SLURM queuing system.
 * Parallelization tools: arrayrun and srun
 
-12.00-13.00 Lunch
+12.00-13.00 Break
 
 13.00-14.00 Workflows [AA]
 
 14.15-17.00 Bioinformatics workflows (continued) [AS]
 
 
-### Friday 27 April 2018
-
-Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/about/getting-around/areas/gaustad/ga04/)
+### Friday 3 April 2020
 
 09.00-10.30 Singularity containers on Slurm [AA]
 
 10.30-11.30 Introduction to cloud computing [AA]
 
-11.30-12.00 Coffee break
+11.30-12.00 Break
 
 12.00-13.30 Advanced HTCondor options [AA]
 
-13:30-14:30 Lunch
+13:30-14:30 Break
 
 14.30-16.30 Bioinformatics workflows on HPC systems (continued) [AA]
 
@@ -191,5 +163,3 @@ Room: Store auditorium, [Kristen Nygaard's building](http://www.uio.no/english/a
 * Hands-on
 
 16.30-17.00 Course evaluation
-
-Good bye!
