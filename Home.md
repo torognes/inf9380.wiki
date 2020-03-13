@@ -8,11 +8,7 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 
 ## IMPORTANT NEWS - TEACHING ON CAMPUS CANCELLED
 
-This course cannot be carried out as planned.
-
-UiO is [closing all teaching](https://www.uio.no/english/about/hse/coronavirus/news/from-tomorrow-uio-will-hold-courses-digitally.html) on campus from Friday 13 March 2020 and onwards to reduce the spread of the Corona virus.
-
-There will therefore be no teaching in this course on campus in Oslo in the planned period (23 March to 3 April).
+This course cannot be carried out as planned. UiO is [closing all teaching](https://www.uio.no/english/about/hse/coronavirus/news/from-tomorrow-uio-will-hold-courses-digitally.html) on campus from Friday 13 March 2020 and onwards to reduce the spread of the Corona virus. There will therefore be no teaching in this course on campus in Oslo in the planned period (23 March to 3 April).
 
 We plan to provide the course in an online / digital form using various means. There will probably be some lectures using video conferencing facilities, some recorded lectures, some self study of lecture presentations etc. We'll do our best.
 
