@@ -46,9 +46,7 @@ The schedule below is very preliminary; there will be changes.
 
 09.00-12.00 High performance scientific computing [AA & DS]
 
-12.00-13.00 Break
-
-13.00-16.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
+12.00-16.00 Break
 
 
 ### Wednesday 25 March 2020
@@ -73,10 +71,9 @@ The schedule below is very preliminary; there will be changes.
 
 12.00-13.00 Break
 
-13.00-14.45 Bioinformatics workflows (continued) [AS]
+13.00-15.00 Parallel programming with R [BHM]
 
-15.00-17.00 Parallel programming with R [BHM]
-
+15.15-18.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
 ### Friday 27 March 2020
 
@@ -101,7 +98,6 @@ The schedule below is very preliminary; there will be changes.
 
 13.00-17.00 Programming for HPC (continued) [OWS & MK]
 
-
 ### Tuesday 31 March 2020
 
 09.00-12.00 Programming for HPC (continued) [OWS & MK]
@@ -109,7 +105,6 @@ The schedule below is very preliminary; there will be changes.
 12.00-13.00 Break
 
 13.00-17.00 Programming for HPC (continued) [OWS & MK]
-
 
 ### Wednesday 1 April 2020
 
@@ -119,39 +114,39 @@ The schedule below is very preliminary; there will be changes.
 
 13.00-15.00 Performance efficiency analysis [OWS]
 
-15.15-17.00 Install a personal HTCondor cluster [AA]
-
-
+15.15-17.00 Containers and Docker [AA]
 
 ### Thursday 2 April 2020
+09.00 - 12.00 Parallel programming with Python
 
-09.00-12.00 Job management [SR]
-
-* SLURM queuing system.
-* Parallelization tools: arrayrun and srun
+* NumPy intro
+* Vectorized operations & broadcasting
+* Advanced indexing, I/O, and misc utilities
+* Visualisation with Python
+* Introduction to MPI
+* Mpi4py (Minimal to be handled in more detail by the MPI guys)
+* Multiprocessing, i.e. process-based "threading"
+* C-extensions
 
 12.00-13.00 Break
 
-13.00-14.00 Workflows [AA]
-
-14.15-16.00 Docker containers and containerised Bioinformatics tools [AA]
-
+13.00 - 17.00 Parallel programming with Python (Continued)
 
 ### Friday 3 April 2020
 
-09.00-10.30 Singularity containers on Slurm [AA]
+09.00-11.00 Job management in Slurm [SR]
 
-11.00-12.00 Introduction to cloud computing [AA]
+11.15-13.00 Singularity containers & Slurm workflows [AA]
 
-12.00-13.00 Break
+13.00-14.00 Break
 
-13.00-14.30 Advanced HTCondor options [AA]
+14.00-15.30 Introduction to HTCondor [AA]
 
-14.45-16.45 Bioinformatics workflows on HPC systems (continued) [AA]
+15.45-17.45 Containerised Bioinformatics tools [AA & AS]
 
 * Bioinformatics workflow with Singularity containers on Slurm
 * Hands-on
-* Bioinformatics workflow with Docker containers on HTCondor
+* Bioinformatics workflow with Docker containers 
 * Hands-on
 
-16.45-17.00 Course evaluation
+17.45-18.00 Course evaluation
