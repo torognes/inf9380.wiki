@@ -71,9 +71,9 @@ The schedule below is very preliminary; there will be changes.
 
 12.00-13.00 Break
 
-13.00-15.00 Parallel programming with R [BHM]
+13.00-16.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
 
-15.15-18.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
+16.15-18.00 Parallel programming with R [BHM]
 
 ### Friday 27 March 2020
 
