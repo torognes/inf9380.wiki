@@ -30,21 +30,21 @@ The schedule below is very preliminary; there will be changes.
 
 09.10-10.00 Introduction to the course [AA]
 
-10.15-12.00 Computer Arithmetic [AA & DS]
+10.15-12.00 Computer Arithmetic [DS]
 
 * Presentation
 * [Hands-on](https://logic.ly/)
 
 12.00-13.00 Break
 
-13.00-15.30 Computer Architecture [AA & DS]
+13.00-15.30 Computer Architecture [DS]
 
 15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
 
 ### Tuesday 24 March 2020
 
-09.00-12.00 High performance scientific computing [AA & DS]
+09.00-12.00 High performance scientific computing [DS]
 
 12.00-16.00 Break
 
