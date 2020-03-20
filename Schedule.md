@@ -26,9 +26,7 @@ The schedule below is very preliminary; there will be changes.
 
 ### Monday 23 March 2020
 
-09.00-09.10 Information about NORBIS
-
-09.10-10.00 Introduction to the course [AA]
+09.00-10.00 Introduction to the course [AA]
 
 10.15-12.00 Computer Arithmetic [DS]
 
