@@ -51,7 +51,7 @@ The schedule below is very preliminary; there will be changes.
 
 ### Wednesday 25 March 2020
 
-09.00-11.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/intro-assembly-and-mapping.pdf) [TR]
+09.00-11.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/inf9380-2020-intro-assembly-and-mapping.pdf) [TR]
 
 11.15-12.00 Bioinformatics workflows [AS]
 
@@ -71,7 +71,7 @@ The schedule below is very preliminary; there will be changes.
 
 12.00-13.00 Break
 
-13.00-16.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/intro-parallel-programming.pdf) [TR]
+13.00-16.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf) [TR]
 
 16.15-18.00 Parallel programming with R [BHM]
 
