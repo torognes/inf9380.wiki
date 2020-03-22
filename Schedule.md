@@ -19,7 +19,7 @@ The course is scheduled from Monday 23 March to Friday 3 April 2020.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
-The schedule below is very preliminary; there will be changes.
+The schedule below is preliminary.
 
 
 ## Week 1
