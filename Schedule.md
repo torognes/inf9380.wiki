@@ -49,7 +49,10 @@ The schedule below is very preliminary; there will be changes.
 
 ### Wednesday 25 March 2020
 
-09.00-11.00 [Introduction to mapping and assembly](https://github.com/torognes/inf9380/blob/master/mapping-and-assembly/inf9380-2020-intro-assembly-and-mapping.pdf) [TR]
+09.00-11.00 Introduction to sequencing, mapping and assembly [TR]
+* [PDF with presentation](https://github.com/torognes/inf9380/blob/master/sequencing-mapping-assembly/inf9380-2020-intro-sequencing-mapping-assembly.pdf)
+* Recorded lecture available in the Google Drive folder (Length: 1h 35m 31s)
+* Ask questions on Mattermost
 
 11.15-12.00 Bioinformatics workflows [AS]
 
