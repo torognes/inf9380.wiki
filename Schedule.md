@@ -115,7 +115,7 @@ The schedule below is very preliminary; there will be changes.
 15.15-17.00 Containers and Docker [AA]
 
 ### Thursday 2 April 2020
-09.00 - 12.00 Parallel programming with Python
+09.00 - 12.00 Parallel programming with Python [DS]
 
 * NumPy intro
 * Vectorized operations & broadcasting
