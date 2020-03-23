@@ -38,7 +38,7 @@ The schedule below is preliminary.
 12.00-13.00 Break
 
 13.00-15.30 Computer Architecture [DS]
-
+* Live lecture on Zoom. Recording available on the Google drive.
 
 ### Tuesday 24 March 2020
 
