@@ -33,6 +33,7 @@ The schedule below is preliminary.
 * Live lecture on Zoom. Recording will be made available.
 * Presentation
 * [Hands-on](https://logic.ly/)
+* Materials available on Google Drive
 
 12.00-13.00 Break
 
