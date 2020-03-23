@@ -27,10 +27,10 @@ The schedule below is preliminary.
 ### Monday 23 March 2020
 
 09.00-10.00 Introduction to the course [AA]
-* Live lecture on Zoom. Recording will be made available.
+* Live lecture on Zoom. Recording available on the Google drive.
 
 10.15-12.00 Computer Arithmetic [DS]
-* Live lecture on Zoom. Recording will be made available.
+* Live lecture on Zoom. Recording available on the Google drive.
 * Presentation
 * [Hands-on](https://logic.ly/)
 * Materials available on Google Drive
