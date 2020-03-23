@@ -27,9 +27,10 @@ The schedule below is preliminary.
 ### Monday 23 March 2020
 
 09.00-10.00 Introduction to the course [AA]
+* Live lecture on Zoom. Recording will be made available.
 
 10.15-12.00 Computer Arithmetic [DS]
-
+* Live lecture on Zoom. Recording will be made available.
 * Presentation
 * [Hands-on](https://logic.ly/)
 
@@ -72,7 +73,10 @@ The schedule below is preliminary.
 
 12.00-13.00 Break
 
-13.00-16.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf) [TR]
+13.00-16.00 Introduction to parallel programming [TR]
+* [PDF with presentation](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf)
+* No live teaching.
+* Recorded lecture will be made available.
 
 16.15-18.00 Parallel programming with R [BHM]
 
