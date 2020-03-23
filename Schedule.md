@@ -44,7 +44,7 @@ The schedule below is preliminary.
 
 09.00-12.00 High performance scientific computing [DS]
 
-12.00-13.00 Break
+12.00-15.30 Break
 
 15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
