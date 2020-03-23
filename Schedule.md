@@ -39,14 +39,14 @@ The schedule below is preliminary.
 
 13.00-15.30 Computer Architecture [DS]
 
-15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
-
 
 ### Tuesday 24 March 2020
 
 09.00-12.00 High performance scientific computing [DS]
 
-12.00-16.00 Break
+12.00-13.00 Break
+
+15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
 
 
 ### Wednesday 25 March 2020
