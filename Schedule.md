@@ -43,6 +43,7 @@ The schedule below is preliminary.
 ### Tuesday 24 March 2020
 
 09.00-12.00 High performance scientific computing [DS]
+* Live lecture on Zoom. Recording will be made available on the Google drive.
 
 12.00-15.30 Break
 
@@ -53,6 +54,7 @@ The schedule below is preliminary.
 
 09.00-11.00 Introduction to sequencing, mapping and assembly [TR]
 * [PDF with presentation](https://github.com/torognes/inf9380/blob/master/sequencing-mapping-assembly/inf9380-2020-intro-sequencing-mapping-assembly.pdf)
+* No live teaching
 * Recorded lecture available in the Google Drive folder (Length: 1h 35m 31s)
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 
@@ -76,8 +78,9 @@ The schedule below is preliminary.
 
 13.00-16.00 Introduction to parallel programming [TR]
 * [PDF with presentation](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf)
-* No live teaching.
-* Recorded lecture will be made available.
+* No live teaching
+* Recorded lecture will be made available
+* Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 
 16.15-18.00 Parallel programming with R [BHM]
 
