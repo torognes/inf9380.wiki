@@ -45,10 +45,9 @@ The schedule below is preliminary.
 09.00-12.00 High performance scientific computing [DS]
 * Live lecture on Zoom. Recording available on the Google drive.
 
-12.00-15.30 Break
+12.00-1700 Break
 
-15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
-* Connect by Zoom
+*Afternoon session postponed until tomorrow.*
 
 
 ### Wednesday 25 March 2020
@@ -68,7 +67,10 @@ The schedule below is preliminary.
 
 12.00-13.00 Break
 
-13.00-17.00 Bioinformatics workflows (continued) [AS]
+13.00-14.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
+* Connect by Zoom
+
+14.00-17.00 Bioinformatics workflows (continued) [AS]
 
 
 ### Thursday 26 March 2020
