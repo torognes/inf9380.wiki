@@ -43,11 +43,12 @@ The schedule below is preliminary.
 ### Tuesday 24 March 2020
 
 09.00-12.00 High performance scientific computing [DS]
-* Live lecture on Zoom. Recording will be made available on the Google drive.
+* Live lecture on Zoom. Recording available on the Google drive.
 
 12.00-15.30 Break
 
 15.30-17.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
+* Connect by Zoom
 
 
 ### Wednesday 25 March 2020
