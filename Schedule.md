@@ -73,7 +73,8 @@ The schedule below is preliminary.
 * Connect by Zoom
 
 14.00-17.00 Bioinformatics workflows (continued) [AS]
-
+* Information available in the Google Drive folder (File: Bioinformatics pipeline)
+* Scripts that will be used for hands-on will be available shortly before the session
 
 ### Thursday 26 March 2020
 
