@@ -55,7 +55,7 @@ The schedule below is preliminary.
 09.00-11.00 Introduction to sequencing, mapping and assembly [TR]
 * [PDF with presentation](https://github.com/torognes/inf9380/blob/master/sequencing-mapping-assembly/inf9380-2020-intro-sequencing-mapping-assembly.pdf)
 * No live teaching
-* Recorded lecture available in the Google Drive folder (Length: 1h 35m 31s)
+* Recorded lecture available in the Google Drive folder (Length: 1h 35m 31s) (in folder "INF9380/Course material/Introduction to sequencing, mapping and assembly (TR)")
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 
 11.15-12.00 Bioinformatics workflows [AS]
