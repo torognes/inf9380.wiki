@@ -93,11 +93,14 @@ The schedule below is preliminary.
 
 ### Friday 27 March 2020
 
-09.00-12.00 Cloud computing and MPC [MP]
+* Before class on Friday, please go through steps 1 and 2 in the instructions here: https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part1.md
+If you have any problems, please contact me on Mattermost! 
+
+09.00-12.00 Cloud computing [MP]
 
 12.00-13.00 Break
 
-13.00-17.00 Cloud computing and MPC (Continued) [MP]
+13.00-17.00 Cloud computing(Continued) [MP]
 
 
 ## Week 2
