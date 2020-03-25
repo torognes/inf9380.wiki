@@ -61,7 +61,7 @@ The schedule below is preliminary.
 11.15-12.00 Bioinformatics workflows [AS]
 * Introduction to bioinformatics tools and workflows; Overview of variant calling; Hands on; Parallelization of bioinformatics tools
 * [PDF with presentation](https://github.com/torognes/inf9380/blob/master/variant-calling-2020/VariantCalling_2020.pdf); No live teaching
-* Recorded lectures available in the Google Drive folder (In Course Material -> Bioinformatics - Variant Calling (AS)) (Length: 17m 39s)
+* Recorded lecture available in the Google Drive folder (In _Course Material_ -> _Bioinformatics - Variant Calling (AS)_) (Length: 17m 39s)
 * Recommended presentation to watch: [BroadE: Introduction to data processing and variant detection for next-generation DNA sequencing](https://www.youtube.com/watch?v=1m0ZiEvzDKI) (Length: 28m 47s)
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 * Full length [GATK VC pipeline tutorial](https://www.youtube.com/playlist?list=PLjiXAZO27elC0f7uBtARUDIqxhHw6uU3K). For researchers who are planning to use this in their future research. Not necessary for this course (Length: 5+ hours)
@@ -73,9 +73,9 @@ The schedule below is preliminary.
 * Connect by Zoom
 
 14.00-17.00 Bioinformatics workflows (continued) [AS]
-* Information available in the Google Drive folder (File: Bioinformatics pipeline)
-* Recorded lectures available in the Google Drive folder (Length: 13m 04s)
-* Scripts that will be used for hands-on will be available shortly before the session
+* Information available in the Google Drive folder (In _Course Material_ -> _Bioinformatics - Variant Calling (AS)_ -> _Hands-on pipeline_ Refer to pages 1-3)
+* Recorded lecture available in the Google Drive folder (Length: 13m 04s)
+
 
 ### Thursday 26 March 2020
 
