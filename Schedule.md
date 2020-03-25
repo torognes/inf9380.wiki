@@ -66,16 +66,13 @@ The schedule below is preliminary.
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 * Full length [GATK VC pipeline tutorial](https://www.youtube.com/playlist?list=PLjiXAZO27elC0f7uBtARUDIqxhHw6uU3K). For researchers who are planning to use this in their future research. Not necessary for this course (Length: 5+ hours)
 
-
 12.00-13.00 Break
 
-13.00-14.00 Make sure everyone has access to HPC facilities, practical issues, etc [AA++]
-* Connect by Zoom
-
-14.00-17.00 Bioinformatics workflows (continued) [AS]
+13.00-14.00 Bioinformatics workflows (continued) [AS]
 * Information available in the Google Drive folder (In _Course Material_ -> _Bioinformatics - Variant Calling (AS)_ -> _Hands-on pipeline_ Refer to pages 1-3)
 * Recorded lecture available in the Google Drive folder (Length: 13m 04s)
 
+*Rest of session postponed.*
 
 ### Thursday 26 March 2020
 
@@ -84,9 +81,12 @@ The schedule below is preliminary.
 12.00-13.00 Break
 
 13.00-16.00 Introduction to parallel programming [TR]
-* [PDF with presentation](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf)
 * No live teaching
-* Recorded lecture will be made available
+* [PDF with presentation](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf)
+* Recorded lecture in 3 parts available on Google Drive folder "INF9380/Course material/Introduction to parallel programming (TR)"
+    * Part 1 - Parallel programming (Length: 52m 02s)
+    * Part 2 - Analysing code (Length: 38m 11s)
+    * Part 3 - Exercises (Length: 32m 06s)
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 
 16.15-18.00 Parallel programming with R [BHM]
