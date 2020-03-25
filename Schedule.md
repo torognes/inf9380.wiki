@@ -61,7 +61,7 @@ The schedule below is preliminary.
 11.15-12.00 Bioinformatics workflows [AS]
 * Introduction to bioinformatics tools and workflows; Overview of variant calling; Hands on; Parallelization of bioinformatics tools
 * [PDF with presentation](https://github.com/torognes/inf9380/blob/master/variant-calling-2020/VariantCalling_2020.pdf); No live teaching
-* Recorded lectures available in the Google Drive folder (Length: 17m 39s)
+* Recorded lectures available in the Google Drive folder (Length: 17m 39s and 13m 04s)
 * Recommended presentation to watch: [BroadE: Introduction to data processing and variant detection for next-generation DNA sequencing](https://www.youtube.com/watch?v=1m0ZiEvzDKI) (Length: 28m 47s)
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
 * Full length [GATK VC pipeline tutorial](https://www.youtube.com/playlist?list=PLjiXAZO27elC0f7uBtARUDIqxhHw6uU3K). For researchers who are planning to use this in their future research. Not necessary for this course (Length: 5+ hours)
