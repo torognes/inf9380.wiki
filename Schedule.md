@@ -89,6 +89,7 @@ The schedule below is preliminary.
 
 13.00-14.45 [Parallel programming with R](https://github.com/torognes/inf9380/tree/master/R) [BHM]
 * Live teaching on Zoom
+* Recorded lecture available in the Google Drive folder (Length: 1h 14m 31s)
 
 *Arvind's session postponed until next week.*
 
