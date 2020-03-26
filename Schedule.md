@@ -97,7 +97,7 @@ The schedule below is preliminary.
 ### Friday 27 March 2020
 
 * Before class on Friday, please go through steps 1 and 2 in the instructions here: https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part1.md
-* If you have any problems, please contact me on Mattermost! 
+* If you have any problems, please contact me (@maikenp) on Mattermost! 
 
 09.00-12.00 Cloud computing - Intro and setting up and using Elasticluster [MP]
 
