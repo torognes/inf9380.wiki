@@ -90,6 +90,7 @@ The schedule below is preliminary.
 13.00-16.00 Bioinformatics workflows (continued) [AS]
 
 16.15-18.00 Parallel programming with R [BHM]
+* Live teaching on Zoom
 
 ### Friday 27 March 2020
 
