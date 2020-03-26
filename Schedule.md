@@ -76,11 +76,7 @@ The schedule below is preliminary.
 
 ### Thursday 26 March 2020
 
-09.00-12.00 Bioinformatics workflows (continued) [AS]
-
-12.00-13.00 Break
-
-13.00-16.00 Introduction to parallel programming [TR]
+09.00-12.00 Introduction to parallel programming [TR]
 * No live teaching
 * [PDF with presentation](https://github.com/torognes/inf9380/blob/master/parallel-programming/lecture/inf9380-2020-intro-parallel-programming.pdf)
 * Recorded lecture in 3 parts available on Google Drive folder "INF9380/Course material/Introduction to parallel programming (TR)"
@@ -88,6 +84,10 @@ The schedule below is preliminary.
     * Part 2 - Analysing code (Length: 38m 11s)
     * Part 3 - Exercises (Length: 32m 06s)
 * Ask questions on [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square)
+
+12.00-13.00 Break
+
+13.00-16.00 Bioinformatics workflows (continued) [AS]
 
 16.15-18.00 Parallel programming with R [BHM]
 
