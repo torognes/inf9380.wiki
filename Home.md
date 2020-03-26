@@ -50,4 +50,4 @@ All students need to use their own laptop computer. SSH Terminal is required to 
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
 #### HPC cluster account
-The Saga HPC cluster will be used for hands-on exercises and for the test. The project account for the course is nn9989k. All course participants will be members of this project account.
+The Saga HPC cluster will be used for hands-on exercises and for the test. The project account for the course is nn9988k. All course participants will be members of this project account.
