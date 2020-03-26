@@ -87,10 +87,11 @@ The schedule below is preliminary.
 
 12.00-13.00 Break
 
-13.00-16.00 Bioinformatics workflows (continued) [AS]
-
-16.15-18.00 Parallel programming with R [BHM]
+13.00-14.45 [Parallel programming with R](https://github.com/torognes/inf9380/tree/master/R) [BHM]
 * Live teaching on Zoom
+
+15.00-18.00 Bioinformatics workflows (continued) [AS]
+
 
 ### Friday 27 March 2020
 
