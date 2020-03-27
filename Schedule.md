@@ -97,18 +97,21 @@ The schedule below is preliminary.
 ### Friday 27 March 2020
 
 * Before class on Friday, please go through steps 1 and 2 in the instructions here: https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part1.md
-* If you have any problems, please contact me (@maikenp) on Mattermost! 
+* If you have any problems, please contact me (@maikenp) on Mattermost!
 
 Material can be found here: https://github.com/torognes/inf9380/tree/master/cloud
+
+Live sessions on Zoom. Recorded sessions available on the Google drive in the folder "INF9380/Course material/Recorded Zoom sessions".
 
 09.00-12.00 Cloud computing - Intro and setting up and using Elasticluster [MP]
 * [Introduction](https://github.com/torognes/inf9380/blob/master/cloud/cloud_computing_part1_intro.pdf)
 * [Elasticluster](https://github.com/torognes/inf9380/blob/master/cloud/cloud_computing_part2_elasticluster.pdf)
 * [Hands-on prep](https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part1.md)
 * [Hands-on create a cluster](https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part2.md)
+
 12.00-13.00 Break
 
-13.00-15.00 Cloud computing(Continued) - Grid computing [MP]
+13.00-15.00 Cloud computing (continued) - Grid computing [MP]
 * [Computing grids](https://github.com/torognes/inf9380/blob/master/cloud/cloud_computing_part3_grid.pdf)
 * [Hands-on grid](https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part3.md)
 
