@@ -120,23 +120,32 @@ Live sessions on Zoom. Recorded sessions available on the Google drive in the fo
 
 ### Monday 30 March 2020
 
-09.00-12.00 Programming for HPC [OWS & MK]
+09.00-12.00 Programming for HPC [OWS]
 
-* OpenMP
-* MPI
-* ...
+* Intro
 
 12.00-13.00 Break
 
-13.00-17.00 Programming for HPC (continued) [OWS & MK]
+13.00-14.30 Programming for HPC (continued) [OWS]
+
+* SIMD
+
 
 ### Tuesday 31 March 2020
 
-09.00-12.00 Programming for HPC (continued) [OWS & MK]
+09.00-12.00 Programming for HPC (continued) [OWS]
+
+* OpenMP
 
 12.00-13.00 Break
 
-13.00-17.00 Programming for HPC (continued) [OWS & MK]
+13.00-15.00 Programming for HPC (continued) [OWS]
+
+* MPI
+
+15.15-17.00 Bioinformatics workflows (continued) [AS]
+
+* Live hands-on session on Zoom
 
 ### Wednesday 1 April 2020
 
