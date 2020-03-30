@@ -41,9 +41,6 @@ The schedule below is preliminary.
 
 12.00-1700 Break
 
-*Afternoon session postponed until tomorrow.*
-
-
 ### Wednesday 25 March 2020
 
 09.00-11.00 Introduction to sequencing, mapping and assembly [TR]
@@ -66,8 +63,6 @@ The schedule below is preliminary.
 * Information available in the Google Drive folder (In _Course Material_ -> _Bioinformatics - Variant Calling (AS)_ -> _Hands-on pipeline_ Refer to pages 1-3)
 * Recorded lecture available in the Google Drive folder (Length: 13m 04s)
 
-*Rest of session postponed.*
-
 ### Thursday 26 March 2020
 
 09.00-12.00 Introduction to parallel programming [TR]
@@ -85,17 +80,12 @@ The schedule below is preliminary.
 * Live teaching on Zoom
 * Recorded lecture available in the Google Drive folder (Length: 1h 14m 31s)
 
-*Arvind's session postponed until next week.*
-
-
 ### Friday 27 March 2020
 
 * Before class on Friday, please go through steps 1 and 2 in the instructions here: https://github.com/torognes/inf9380/blob/master/cloud/elasticluster_part1.md
 * If you have any problems, please contact me (@maikenp) on Mattermost!
-
-Material can be found here: https://github.com/torognes/inf9380/tree/master/cloud
-
-Live sessions on Zoom. Recorded sessions available on the Google drive in the folder "INF9380/Course material/Recorded Zoom sessions".
+* Live sessions on Zoom. Recorded sessions available on the Google drive in the folder "INF9380/Course material/Recorded Zoom sessions".
+* Material can be found here: https://github.com/torognes/inf9380/tree/master/cloud
 
 09.00-12.00 Cloud computing - Intro and setting up and using Elasticluster [MP]
 * [Introduction](https://github.com/torognes/inf9380/blob/master/cloud/cloud_computing_part1_intro.pdf)
