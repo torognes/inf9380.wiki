@@ -114,28 +114,23 @@ Live sessions on Zoom. Recorded sessions available on the Google drive in the fo
 
 ### Monday 30 March 2020
 
-09.00-12.00 Programming for HPC [OWS]
+09.00-12.00 HPC programming - Introduction [OWS]
 
-* Intro
+* Introduction to HPC programming
+* Live Teaching on Zoom. Recorded lectures available in the Google Drive folder.
+* Materials available on [GitHub](https://github.com/torognes/inf9380/tree/master/hpc-programming) and in the Google Drive folder "INF9380/Course material/Parallel programming - SIMD/OpenMP/MPI".
 
 12.00-13.00 Break
 
-13.00-14.30 Programming for HPC (continued) [OWS]
-
-* SIMD
-
+13.00-14.30 HPC programming (continued) - Single instruction Multiple Data (SIMD) [OWS]
 
 ### Tuesday 31 March 2020
 
-09.00-12.00 Programming for HPC (continued) [OWS]
-
-* OpenMP
+09.00-12.00 HPC programming (continued) - OpenMP [OWS]
 
 12.00-13.00 Break
 
-13.00-15.00 Programming for HPC (continued) [OWS]
-
-* MPI
+13.00-15.00 HPC Programming (continued) - MPI [OWS]
 
 15.15-17.00 Bioinformatics workflows (continued) [AS]
 
