@@ -1,14 +1,8 @@
 # Schedule
 
-## IMPORTANT NEWS - TEACHING ON CAMPUS CANCELLED
+## ONLINE ONLY - NO TEACHING ON CAMPUS
 
-This course cannot be carried out as planned. UiO is [closing all teaching](https://www.uio.no/english/about/hse/coronavirus/news/from-tomorrow-uio-will-hold-courses-digitally.html) on campus from Friday 13 March 2020 and onwards to reduce the spread of the Corona virus. There will therefore be no teaching in this course on campus in Oslo in the planned period (23 March to 3 April).
-
-We plan to provide the course in an online / digital form using various means. There will probably be some lectures using video conferencing facilities, some recorded lectures, some self study of lecture presentations etc. We'll do our best.
-
-We will use Zoom for online teaching. Please get familiar with the software and make it work well on your computer. Here is information about Zoom on the UiO webpages:
-
-https://www.uio.no/english/services/it/phone-chat-videoconf/zoom/
+This course will be provided in an online / digital form using various means in the period 23 March to 3 April 2020. There will be some live lectures using [Zoom](https://www.uio.no/english/services/it/phone-chat-videoconf/zoom/); these will be recorded and made available on the Google drive. Other lectures will only be available as pre-recorded lectures or as self-study material. Please use [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square) to collaborate and discuss.
 
 Do not hesitate to contact [Torbjørn Rognes](https://www.mn.uio.no/ifi/english/people/aca/torognes/) if you have any questions about the course.
 
