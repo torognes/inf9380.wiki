@@ -128,7 +128,11 @@ The schedule below is preliminary.
 
 ### Wednesday 1 April 2020
 
-09.00-12.00 [Code and data management with version control and hands-on](https://github.com/leondutoit/git-for-research) [LCT]
+09.00-12.00 Code and data management with version control [LCT]
+* No live teaching. Self study only.
+* [Lecture presentation](https://github.com/leondutoit/git-for-research/blob/master/vcs-git-intro.pdf)
+* [Materials](https://github.com/leondutoit/git-for-research)
+* [Practical session](https://github.com/leondutoit/git-for-research/blob/master/course.md)
 
 12.00-13.00 Break
 
