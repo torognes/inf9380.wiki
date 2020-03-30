@@ -27,8 +27,8 @@ If not, please follow this procedure:
 
 * Finally you may log in to Saga
 
-    * Using ssh in a terminal: `ssh username@saga.sigma2.no`
-    * You can also use Putty or another terminal application if you are on Windows
+    * Using ssh in a terminal: `ssh username@saga.sigma2.no` (replace `username` with your real username)
+    * You can also use Putty or another terminal application if you are using Windows
 
 * To check that you have access to the nn9988k project:
 
