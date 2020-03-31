@@ -138,7 +138,8 @@ The schedule below is preliminary.
 
 13.00-15.00 Performance efficiency analysis [OWS]
 
-15.15-17.00 Containers and Docker [AA]
+15.15-17.00 [Containers and Docker](https://github.com/abdulrahmanazab/docker-training-neic) [AA]
+* [Docker containers](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/docker.md)
 
 ### Thursday 2 April 2020
 09.00 - 12.00 Parallel programming with Python [DS]
