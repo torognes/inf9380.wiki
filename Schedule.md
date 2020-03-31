@@ -107,7 +107,7 @@ The schedule below is preliminary.
 09.00-12.00 HPC programming - Introduction [OWS]
 
 * Introduction to HPC programming
-* Live Teaching on Zoom. Recorded lectures available in the Google Drive folder.
+* Live Teaching on Zoom. Recorded sessions available in the Google Drive folder.
 * Materials available on [GitHub](https://github.com/torognes/inf9380/tree/master/hpc-programming) and in the Google Drive folder "INF9380/Course material/Parallel programming - SIMD/OpenMP/MPI".
 
 12.00-13.00 Break
@@ -123,8 +123,8 @@ The schedule below is preliminary.
 13.00-15.00 HPC Programming (continued) - MPI [OWS]
 
 15.15-17.00 Bioinformatics workflows (continued) [AS]
-
 * Live hands-on session on Zoom
+* Recorded session available in the Google Drive folder.
 
 ### Wednesday 1 April 2020
 
@@ -142,7 +142,7 @@ The schedule below is preliminary.
 * [Docker containers](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/docker.md)
 
 ### Thursday 2 April 2020
-09.00 - 12.00 Parallel programming with Python [DS]
+09.00-12.00 Parallel programming with Python [DS]
 
 * NumPy intro
 * Vectorized operations & broadcasting
@@ -155,7 +155,7 @@ The schedule below is preliminary.
 
 12.00-13.00 Break
 
-13.00 - 17.00 Parallel programming with Python (Continued)
+13.00-17.00 Parallel programming with Python (Continued) [DS]
 
 ### Friday 3 April 2020
 
