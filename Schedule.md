@@ -160,6 +160,7 @@ The schedule below is preliminary.
 ### Friday 3 April 2020
 
 09.00-11.00 [Job management in Slurm](https://sabryr.github.io/hpc-intro/) [SR]
+            If you are on Windows please install [gitforwindows](https://gitforwindows.org/) . (Installation help video)[https://www.youtube.com/watch?v=339AEqk9c-8]
 
 11.15-13.00 Singularity containers & Slurm workflows [AA]
 
