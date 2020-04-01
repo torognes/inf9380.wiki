@@ -159,7 +159,7 @@ The schedule below is preliminary.
 
 ### Friday 3 April 2020
 
-09.00-11.00 [Job management in Slurm] (https://sabryr.github.io/hpc-intro/) [SR]
+09.00-11.00 [Job management in Slurm](https://sabryr.github.io/hpc-intro/) [SR]
 
 11.15-13.00 Singularity containers & Slurm workflows [AA]
 
