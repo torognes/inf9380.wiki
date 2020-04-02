@@ -143,6 +143,10 @@ The schedule below is preliminary.
 
 ### Thursday 2 April 2020
 09.00-12.00 Parallel programming with Python [DS]
+* Live lecture on Zoom.
+* [Material](https://github.com/torognes/inf9380/tree/master/python-in-hpc) ([older version with full-size slides](https://github.com/torognes/inf9380/tree/spring2018/python-in-hpc/lectures))
+
+Topics:
 
 * NumPy intro
 * Vectorized operations & broadcasting
