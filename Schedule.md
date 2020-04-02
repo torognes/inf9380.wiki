@@ -168,7 +168,7 @@ Topics:
 ### Friday 3 April 2020
 
 09.00-11.00 Job management in Slurm [SR]
-* [Course material] (https://sabryr.github.io/hpc-intro/)
+* [Course material] (https://sabryr.github.io/hpc-intro-new/)
 * If you are on **Windows** please install [gitforwindows](https://gitforwindows.org/) . 
 * [Installation help video](https://www.youtube.com/watch?v=339AEqk9c-8)
 
