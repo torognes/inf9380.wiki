@@ -137,8 +137,12 @@ The schedule below is preliminary.
 12.00-13.00 Break
 
 13.00-15.00 Performance efficiency analysis [OWS]
+* Live Zoom session
+* Recorded session available in the Google Drive folder
+* Material available on Google Drive in folder "INF9380/Course material/Performance efficiency analysis"
 
-15.15-17.00 [Containers and Docker](https://github.com/abdulrahmanazab/docker-training-neic) [AA]
+15.15-17.00 Containers and Docker [AA]
+* [Containers and Docker](https://github.com/abdulrahmanazab/docker-training-neic)
 * [Docker containers](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/docker.md)
 
 ### Thursday 2 April 2020
@@ -163,8 +167,8 @@ Topics:
 
 ### Friday 3 April 2020
 
-09.00-11.00 [Job management in Slurm](https://sabryr.github.io/hpc-intro/) [SR]
-
+09.00-11.00 Job management in Slurm [SR]
+* [Materials](https://sabryr.github.io/hpc-intro/)
 * If you are on Windows please install [gitforwindows](https://gitforwindows.org/) . 
 * [Installation help video](https://www.youtube.com/watch?v=339AEqk9c-8)
 
