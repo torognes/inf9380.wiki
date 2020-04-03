@@ -168,13 +168,17 @@ Topics:
 ### Friday 3 April 2020
 
 09.00-11.00 Job management in Slurm [SR]
-* [Course material] (https://sabryr.github.io/hpc-intro-new/)
+* [Course material](https://sabryr.github.io/hpc-intro-new/)
 * If you are on **Windows** please install [gitforwindows](https://gitforwindows.org/) . 
 * [Installation help video](https://www.youtube.com/watch?v=339AEqk9c-8)
 
 11.15-13.30 Singularity containers (Self study)[AA]
 * [Singularity 101](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/singularity.md)
-* [Singularity with MPI](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/singularity-openmpi.md)
+  * Singularity basics [15:00 Playlist](https://www.youtube.com/watch?v=wGJnkRmW5iU&list=PL052H4iYGzysewYEelldGPOgKRJkxd5zp)
+* [Singularity Tutorial](https://github.com/ArangoGutierrez/Singularity-tutorial)
+* Singularity with MPI
+  * [Hands-on](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/singularity-openmpi.md)
+  * [Video tutorial 07:49](https://www.youtube.com/watch?v=0jMj2-AdNRI)
 
 13.30-14.30 Break
 
