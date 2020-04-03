@@ -172,11 +172,17 @@ Topics:
 * If you are on **Windows** please install [gitforwindows](https://gitforwindows.org/) . 
 * [Installation help video](https://www.youtube.com/watch?v=339AEqk9c-8)
 
-11.15-13.00 Singularity containers & Slurm workflows [AA]
+11.15-13.30 Singularity containers (Self study)[AA]
+* [Singularity 101](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/singularity.md)
+* [Singularity with MPI](https://github.com/abdulrahmanazab/docker-training-neic/blob/research-bazaar-2020/singularity-openmpi.md)
 
-13.00-14.00 Break
+13.30-14.30 Break
 
-14.00-15.30 Introduction to HTCondor [AA]
+14.30-15.30 [Slurm workflows](https://github.com/abdulrahmanazab/sdag)(Self study)[AA]
+* Read the description
+* Solve the exercises 
+  * Simple: example 1 and 2
+  * Advanced: chip-seq-workflow 
 
 15.45-17.45 Containerised Bioinformatics tools [AA & AS]
 
