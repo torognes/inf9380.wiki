@@ -200,3 +200,5 @@ Topics:
 * Recorded session will be available in the Google Drive folder
 
 16.30-17.00 Course evaluation
+
+* Please fill out the evaluation form on the link provided in the email and on Mattermost. Thanks!
