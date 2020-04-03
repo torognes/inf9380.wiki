@@ -192,11 +192,11 @@ Topics:
   * Simple: example 1 and 2
   * Advanced: chip-seq-workflow 
 
-15.45-17.45 Containerised Bioinformatics tools [AA & AS]
+15.45-16.15 Containerised Bioinformatics tools [AA & AS]
 
-* Bioinformatics workflow with Singularity containers on Slurm
-* Hands-on
-* Bioinformatics workflow with Docker containers 
-* Hands-on
+* Bioinformatics workflow with Docker [singularity] containers - demo
+* Live demo
+* Information available in the Google Drive folder (In _Course Material_ -> _Bioinformatics - Variant Calling (AS)_ -> _Hands-on pipeline_ Refer to pages 3 - 4)
+* Recorded session will be available in the Google Drive folder
 
-17.45-18.00 Course evaluation
+16.30-17.00 Course evaluation
