@@ -4,4 +4,6 @@ The exam will be a practical student project (home exam) with hand-in of a writt
 
 Update: UiO is changing how exams are being carried out due to the coronavirus situation. For this course it probably means that all students will be graded on a pass/fail scale.
 
+There will be ample time to carry out the project before the report must be submitted.
+
 Further details will provided later by email to all students.
