@@ -197,7 +197,7 @@ Topics:
 * Bioinformatics workflow with Docker [singularity] containers - demo
 * Live demo
 * Information available in the Google Drive folder (In _Course Material_ -> _Bioinformatics - Variant Calling (AS)_ -> _Hands-on pipeline_ Refer to pages 3 - 4)
-* Recorded session will be available in the Google Drive folder
+* Recorded session available in the Google Drive folder
 
 16.30-17.00 Course evaluation
 
