@@ -8,6 +8,7 @@ AA | [Abdulrahman Azab](https://www.usit.uio.no/english/about/organisation/rc/rs
 AS | [Arvind Sundaram](https://www.sequencing.uio.no/about/people/arvind-sundaram.html) | Dept. Med. Gen., OUS
 BHM | [Bjørn-Helge Mevik](https://www.usit.uio.no/english/about/organisation/rc/ris/staff/bhm/) | USIT, UiO
 DS | [Darren Starr](https://www.usit.uio.no/om/organisasjon/itf/fi/ansatte/darrenst/) | USIT, UiO
+GAH | [Ghadi S. Al Hajj](https://www.mn.uio.no/ifi/english/people/aca/ghadia/) | IFI, UiO
 LCT | [Leon Charl du Toit](https://www.usit.uio.no/om/organisasjon/itf/ft/ansatte/leoncd/index.html) | USIT, UiO
 MK | [Marcin Krotkiewski](https://www.usit.uio.no/english/about/organisation/rc/ris/staff/marcink/index.html) | USIT, UiO
 MP | [Maiken Pedersen](https://www.usit.uio.no/om/organisasjon/itf/fi/ansatte/maikenp/index.html) | USIT, UiO
