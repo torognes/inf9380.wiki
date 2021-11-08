@@ -16,7 +16,7 @@ The number of slots is limited to 30.
 
 ## Course location
 
-The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in Ole Johan Dahl's building where the Department of Informatics is located.
+The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in [Ole Johan Dahl's building](https://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) where the [Department of Informatics](https://www.mn.uio.no/ifi/english/index.html) is located.
 
 ## Collaboration with Mattermost
 
