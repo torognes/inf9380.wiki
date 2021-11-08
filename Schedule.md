@@ -1,17 +1,10 @@
 # Schedule
 
-## Location
-
 The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in Ole Johan Dahl's building where the Department of Informatics is located.
-
-
-## Schedule
-
-The course is scheduled from Monday 14 March to Friday 25 March 2022.
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
-The schedule below is very preliminary.
+**Please note that the schedule below is very preliminary.**
 
 
 ## Week 1
