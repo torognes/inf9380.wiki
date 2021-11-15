@@ -10,7 +10,7 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 
 **_PhD students not at the University of Oslo (UiO) who wish to earn credits for the course MUST apply for [status as a visiting PhD candidate](https://www.mn.uio.no/english/research/phd/educational-component/visiting-phd.html) within 15th December 2021._**
 
-The [application form](https://nettskjema.no/a/107133) for visiting PhD students is opened 15th November.
+The [application form](https://nettskjema.no/a/107134) for visiting PhD students is opened 15th November.
 
 All students should register for the course using [Studentweb at UiO](https://studentweb.uio.no/). In addition, you should also register for the course at [NORBIS](https://forms.gle/mhfPZ4eor4mHgurn9).
 
