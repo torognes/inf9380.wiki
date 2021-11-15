@@ -1,8 +1,8 @@
 # High-Performance Computing in Bioinformatics
 
-[INF5380](http://www.uio.no/studier/emner/matnat/ifi/INF5380/) /
-[INF9380](http://www.uio.no/studier/emner/matnat/ifi/INF9380/) /
-[NORBIS](http://norbis.w.uib.no/activities/courses/high-performance-computing-in-bioinformatics-3/)
+[INF5380](https://www.uio.no/studier/emner/matnat/ifi/INF5380/) /
+[INF9380](https://www.uio.no/studier/emner/matnat/ifi/INF9380/) /
+[NORBIS](https://norbis.w.uib.no/high-performance-computing-in-bioinformatics/)
 
 This is a course organised at the [University of Oslo](http://www.uio.no/) and funded by [NORBIS](https://norbis.w.uib.no).
 
