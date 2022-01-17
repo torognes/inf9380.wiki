@@ -14,6 +14,10 @@ Register for the course at [NORBIS](https://forms.gle/mhfPZ4eor4mHgurn9). If pos
 
 The number of slots is limited to 30.
 
+## Changes due to the pandemic
+
+It is not yet decided if the course will be given in person or on Zoom. In the current pandemic situation it is difficult to organise the course on campus due to space requirements, but if conditions improve we might be able to. A decision will be made in late February. For students outside Oslo, please do not make any non-refundable bookings yet!
+
 ## Course location
 
 The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in [Ole Johan Dahl's building](https://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) where the [Department of Informatics](https://www.mn.uio.no/ifi/english/index.html) is located.
