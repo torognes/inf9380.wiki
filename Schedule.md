@@ -24,15 +24,17 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Tuesday 15 March 2022
 
-09.15-12.00 High performance scientific computing [DS]
+09.15-10.00 Introduction to parallel programming [TR]
+
+10.15-12.00 Job management with Slurm [SR]
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Introduction to parallel programming [TR]
+13.15-14.00 Job management with Slurm, continued [SR]
 
-14.15-16.00 Parallel programming with R [BHM]
+14.15-15.00 Slurm workflows [AA]
 
-16.15-17.00 Tour to see Fox cluster [SR++]
+15.15-17.00 High performance scientific computing [DS]
 
 
 ### Wednesday 16 March 2022
@@ -66,28 +68,6 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Monday 21 March 2022
 
-09.15-10.00 Introduction to sequencing, mapping and assembly [TR]
-
-10.15-12.00 Bioinformatics workflows [AS]
-
-12.00-13.15 Lunch break
-
-13.15-17.00 Bioinformatics workflows, continued [AS]
-
-
-### Tuesday 22 March 2022
-
-09.15-12.00 Job management with Slurm [SR]
-
-12.00-13.15 Lunch break
-
-13.15-14.00 Slurm workflows [AA]
-
-14.15-17.00 Bioinformatics workflows, continued [AS]
-
-
-### Wednesday 23 March 2022
-
 09.15-10.00 Introduction to containers [AA]
 
 10.15-12.00 Docker containers [AA]
@@ -101,16 +81,41 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 16.15-17.00 Bioinformatics tools in Singularity containers [AA]
 
 
-### Thursday 24 March 2022
+### Tuesday 22 March 2022
 
-09.15-12.00 Code and data management with version control [LCT]
+09.15-10.00 Introduction to sequencing, mapping and assembly [TR]
+
+10.15-12.00 Bioinformatics workflows [AS]
 
 12.00-13.15 Lunch break
 
-13.15-15.00 HPC programming with OpenMP [OWS]
+13.15-17.00 Bioinformatics workflows, continued [AS]
 
-15.15-17.00 Performance efficiency analysis [OWS]
 
+### Wednesday 23 March 2022
+
+09.15-12.00 Bioinformatics workflows, continued [AS]
+
+12.00-13.15 Lunch break
+
+13.15-14.00 Bioinformatics workflows, continued [AS]
+
+14.15-16.00 Parallel programming with R [BHM]
+
+16.15-17.00 Tour to see Fox cluster [SR++]
+
+
+### Thursday 24 March 2022
+
+09.15-11.00 HPC best practices [OWS]
+
+11.15-12.00 Performance analysis [OWS]
+
+12.00-13.15 Lunch break
+
+13.15-14.00 Performance analysis, continued [OWS]
+
+14.15-17.00 Code and data management with version control [SR]
 
 
 ### Friday 25 March 2022
@@ -119,6 +124,8 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 12.00-13.15 Lunch break
 
-12.15-16.00 Cloud computing, continued [MP]
+13.15-14.00 Cloud computing, continued [MP]
+
+14.15-16.00 Performance analysis hands-on [OWS]
 
 16.15-17.00 Course evaluation and goodbye
