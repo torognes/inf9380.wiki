@@ -16,7 +16,7 @@ The number of slots is limited to 30.
 
 ## Changes due to the pandemic
 
-It is not yet decided if the course will be given in person or on Zoom. In the current pandemic situation it is difficult to organise the course on campus due to space requirements, but if conditions improve we might be able to. A decision will be made in late February. For students outside Oslo, please do not make any non-refundable bookings yet!
+The course will be given in person on the campus in Oslo. We strongly encourage students to be present physically. For those that are unable to be there, we will try to provide a hybrid option with streaming or recorded lectures on Zoom.
 
 ## Course location
 
@@ -47,7 +47,7 @@ All students need to use their own laptop computer. An SSH terminal is required 
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
 ## HPC cluster account
-The Saga HPC cluster will be used for hands-on exercises and for the test. The project account for the course is nn9988k. All course participants will be members of this project account.
+The Educloud Fox cluster and the NREC resources will be used for hands-on exercises. All students will be given access.
 
 ## Other issues
 
