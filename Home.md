@@ -24,7 +24,7 @@ The course will be given on the campus of the University of Oslo from the 14th t
 
 ## Collaboration with Mattermost
 
-We will use [Mattermost](https://mattermost.uio.no/) for collaboration, questions and discussions. All teachers and students should be members of them team. Please log in and follow the channels there.
+We will use [Mattermost](https://mattermost.uio.no/) for collaboration, questions and discussions. All teachers and students will be become members of the team. Please log in and follow the channels there.
 
 ## Course details
 
