@@ -10,9 +10,9 @@ This is a course organised at the [University of Oslo](http://www.uio.no/) and f
 
 Register for the course at [NORBIS](https://forms.gle/mhfPZ4eor4mHgurn9). If possible, please also register for the course using [Studentweb at UiO](https://studentweb.uio.no/).
 
-**_PhD students not at the University of Oslo (UiO) who wish to earn credits for the course MUST apply to NORBIS by February 18th 2022 at the latest._**
+If you are not already a UiO student or PhD guest it is now too late to earn credits for the course.
 
-The number of slots is limited to 30.
+The number of slots is limited to 30. There are currently 28 students, as of March 1st.
 
 ## Changes due to the pandemic
 
