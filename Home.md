@@ -46,13 +46,12 @@ All students need to use their own laptop computer. An SSH terminal is required 
 * [Sigma2 HPC and storage documentation](https://documentation.sigma2.no)
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
 
-## HPC cluster account
+## Educloud Fox cluster and NREC cloud resources
+
 The Educloud Fox cluster and the NREC resources will be used for hands-on exercises. All students will be given access.
 
-## Educloud Research (Fox)
-
-* [Apply for access](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html) The project code is "ec34".
-* [User manual](https://www.uio.no/english/services/it/research/platforms/edu-research/help/)
+* [Apply for access to Educloud](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html) The project code is "ec34".
+* [Educloud user manual](https://www.uio.no/english/services/it/research/platforms/edu-research/help/)
 
 ## Other issues
 
