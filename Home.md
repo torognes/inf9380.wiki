@@ -49,6 +49,11 @@ All students need to use their own laptop computer. An SSH terminal is required 
 ## HPC cluster account
 The Educloud Fox cluster and the NREC resources will be used for hands-on exercises. All students will be given access.
 
+## Educloud Research (Fox)
+
+* [Apply for access](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html) The project code is "ec34".
+* [User manual](https://www.uio.no/english/services/it/research/platforms/edu-research/help/)
+
 ## Other issues
 
 Do not hesitate to contact [Torbjørn Rognes](https://www.mn.uio.no/ifi/english/people/aca/torognes/) if you have any questions about the course.
