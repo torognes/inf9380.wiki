@@ -6,4 +6,6 @@ Lunch will be from 12.00 to 13.00 each day. We recommend the canteen on the grou
 
 We will provide coffee and tea during the morning sessions.
 
-We plan to serve pizza on one day and go to a restaurant together another day.
+We will have dinner at Olivia restaurant Olivia at Aker brygge on Thursday 17th March at 20.00.
+
+We plan to serve pizza on another day.
