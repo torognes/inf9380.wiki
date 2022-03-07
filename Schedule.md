@@ -58,6 +58,8 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 13.15-17.00 Introduction to containers [AA]
 
+20.00-23.00 Dinner at Olivia, Aker brygge
+
 
 ### Friday 18 March 2022
 
