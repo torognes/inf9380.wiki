@@ -65,9 +65,8 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Bioinformatics workflows with containers [AS]
+13.15-17.00 Bioinformatics workflows with containers [AS]
 
-14.15-17.00 Free (for now)
 
 
 ## Week 2
