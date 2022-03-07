@@ -41,51 +41,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Wednesday 16 March 2022
 
-09.15-12.00 Programming for High-Performance Computing [ML+JE]
-
-12.00-13.15 Lunch break
-
-13.15-17.00 Programming for High-Performance Computing, continued [ML+JE]
-
-
-### Thursday 17 March 2022
-
-09.15-12.00 Programming for High-Performance Computing, continued [ML+JE]
-
-12.00-13.15 Lunch break
-
-13.15-17.00 Programming for High-Performance Computing, continued [ML+JE]
-
-
-### Friday 18 March 2022
-
-09.15-12.00 Programming for High-Performance Computing, continued [ML+JE]
-
-12.00-13.15 Lunch break
-
-13.15-17.00 Programming for High-Performance Computing, continued [ML+JE]
-
-
-## Week 2
-
-### Monday 21 March 2022
-
-09.15-10.00 Introduction to containers [AA]
-
-10.15-12.00 Docker containers [AA]
-
-12.00-13.15 Lunch break
-
-13.15-14.00 Bioinformatics tools in Docker containers [AA]
-
-14.15-16.00 Singularity containers [AA]
-
-16.15-17.00 Bioinformatics tools in Singularity containers [AA]
-
-
-### Tuesday 22 March 2022
-
-09.15-10.00 Introduction to sequencing, mapping and assembly [TR]
+09.15-10.00 Introduction to sequencing, mapping and variant calling [TR]
 
 10.15-12.00 Bioinformatics workflows [AS]
 
@@ -94,17 +50,54 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 13.15-17.00 Bioinformatics workflows, continued [AS]
 
 
-### Wednesday 23 March 2022
+### Thursday 17 March 2022
 
 09.15-12.00 Bioinformatics workflows, continued [AS]
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Bioinformatics workflows, continued [AS]
+13.15-17.00 Introduction to containers [AA]
+
+
+### Friday 18 March 2022
+
+09.15-12.00 Introduction to containers, continued [AA]
+
+12.00-13.15 Lunch break
+
+13.15-14.00 Bioinformatics workflows with containers [AS]
+
+14.15-17.00 Free (for now)
+
+
+## Week 2
+
+### Monday 21 March 2022
+
+09.15-12.00 Programming for High-Performance Computing [ML+JE]
+
+12.00-13.15 Lunch break
+
+13.15-17.00 Programming for High-Performance Computing, continued [ML+JE]
+
+
+### Tuesday 22 March 2022
+
+09.15-12.00 Programming for High-Performance Computing, continued [ML+JE]
+
+12.00-13.15 Lunch break
+
+13.15-17.00 Programming for High-Performance Computing, continued [ML+JE]
+
+
+### Wednesday 23 March 2022
+
+09.15-14.15 Free (for now)
 
 14.15-16.00 Parallel programming with R [BHM]
 
 16.15-17.00 Tour to see Fox cluster [SR++]
+
 
 
 ### Thursday 24 March 2022
