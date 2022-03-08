@@ -35,6 +35,8 @@ Please see the following pages for details about the course:
 * [[Schedule]]
 * [[Exam]]
 * [Organisers and lecturers](People)
+* [[Wi-Fi]]
+* [[Educloud Fox cluster]]
 
 ## Required equipment
 All students need to use their own laptop computer. An SSH terminal is required to access the server we will be using. Windows users should install [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
@@ -45,10 +47,6 @@ All students need to use their own laptop computer. An SSH terminal is required 
 * [Git for research](https://github.com/leondutoit/git-for-research)
 * [Sigma2 HPC and storage documentation](https://documentation.sigma2.no)
 * pMap: Parallel Sequence Mapping Tool. [Main page](http://bmi.osu.edu/hpc/software/pmap/pmap.html), [Git repo](https://github.com/agrimaldi/pmap)
-
-## Educloud Fox cluster
-
-The Educloud Fox cluster will be used for hands-on exercises. Please see the [[Educloud Fox cluster]] page for details.
 
 ## NREC cloud resources
 
