@@ -53,8 +53,9 @@ The Educloud Fox cluster will be used for hands-on exercises. All students will 
 * [Apply for access to Educloud](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html) The project code is "ec34". Please notify torognes@ifi.uio.no by email when you have applied and the application will be processed faster.
 * [Educloud user manual](https://www.uio.no/english/services/it/research/platforms/edu-research/help/)
 * [Using fox](https://www.uio.no/english/services/it/research/platforms/edu-research/help/hpc/docs/fox/index.md)
-## NREC cloud resources
 * [Interactive fox machines](https://www.uio.no/english/services/it/research/platforms/edu-research/help/hpc/docs/fox/interactive-machines.md)
+
+## NREC cloud resources
 
 [NREC](https://www.nrec.no/) resources will be used in the course. Details to follow.
 
