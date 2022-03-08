@@ -22,6 +22,13 @@ The course will be given in person on the campus in Oslo. We strongly encourage 
 
 The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in [Ole Johan Dahl's building](https://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) where the [Department of Informatics](https://www.mn.uio.no/ifi/english/index.html) is located. The seminar room is located in the northern end on floor 2 of the building in Gaustadalléen 23B.
 
+## Zoom
+
+A Zoom meeting will be set up for streaming of the course. The lectures on 21-22 March will be given remotely on Zoom.
+
+Zoom details will be distributed by email.
+
+
 ## Collaboration with Mattermost
 
 We will use [Mattermost](https://mattermost.uio.no/) for collaboration, questions and discussions. All teachers and students will be become members of the team. Please log in and follow the channels there.
