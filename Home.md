@@ -50,7 +50,7 @@ All students need to use their own laptop computer. An SSH terminal is required 
 
 The Educloud Fox cluster and the NREC resources will be used for hands-on exercises. All students will be given access.
 
-* [Apply for access to Educloud](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html) The project code is "ec34".
+* [Apply for access to Educloud](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html) The project code is "ec34". Please notify torognes@ifi.uio.no by email when you have applied and the application will be processed faster.
 * [Educloud user manual](https://www.uio.no/english/services/it/research/platforms/edu-research/help/)
 
 ## Other issues
