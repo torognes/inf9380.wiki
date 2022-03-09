@@ -2,9 +2,10 @@
 
 The Educloud Fox cluster will be used for hands-on exercises. All students will be given access.
 
-### Fox basic info
 
-* The project account is `ec34`.
+### Basic info
+
+* Our project account is called `ec34`.
 
 * You'll have access to the partitions `ifi-bigmem` (large memory node) and `ìfi-accel` (node with GPUs).
 
@@ -13,13 +14,20 @@ The Educloud Fox cluster will be used for hands-on exercises. All students will 
 * Your home directory is in `/fp/homes01/u01/ec-username` (replace `username` with your own).
 
 
-### Fox access
+### Getting access
 
 * If you have a Norwegian digital ID (BankID, MinID, BuyPass, Commfides): [Apply for access to Educloud](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html). The project code is `ec34`. To speed up processing, please notify torognes@ifi.uio.no by email when you have applied.
 
 * Some students have experienced problems registering if they are not associated with UiO in Feide. We are currently trying to find a solution to this problem.
 
 * If you do not have a Norwegian digital ID: Please contact torognes@ifi.uio.no as soon as possible with the following information: name, birthdate, passport number, country of residence.
+
+
+### Log in to Fox
+
+After you have obtained access and set up two-factor authentication, You can log in to Fox with `ssh ec-username@fox.educloud.no` (replace `ec-username` with your own).
+
+* [Fox login](https://www.uio.no/english/services/it/research/platforms/edu-research/help/login-fox.html)
 
 
 ### Fox documentation
