@@ -1,1 +1,0 @@
-Sigma2 resources will not be used this year.
