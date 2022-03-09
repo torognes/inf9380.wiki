@@ -6,6 +6,8 @@ The Educloud Fox cluster will be used for hands-on exercises. All students will 
 
 * The project account is `ec34`.
 
+* You'll have access to the partitions `ifi-bigmem` (large memory node) and `ìfi-accel` (node with GPUs).
+
 * The storage area that will be used is in `/projects/ec34/inf9380`.
 
 * Your home directory is in `/fp/homes01/u01/ec-username` (replace `username` with your own).
