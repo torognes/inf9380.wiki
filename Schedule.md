@@ -84,7 +84,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Tuesday 22 March 2022
 
-09.15-12.00 Programming for High-Performance Computing, mpi4py, continued [ML+JE]
+09.15-12.00 Programming for High-Performance Computing, mpi4py [ML+JE]
 
 12.00-13.15 Lunch break
 
