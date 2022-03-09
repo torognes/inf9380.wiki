@@ -31,7 +31,8 @@ Zoom details will be distributed by email.
 
 ## Collaboration with Mattermost
 
-We will use [Mattermost](https://mattermost.uio.no/) for collaboration, questions and discussions. All teachers and students will be become members of the team. Please log in and follow the channels there.
+We will use [Mattermost](https://mattermost.uio.no/ifi-inf5380/channels/town-square) for collaboration, questions and discussions. All teachers and students will be become members of the team. Please log in and follow the channels there. The channel `Town square` is the main channel, the channel `Off-topic` is for informal discussions, while the teachers have their own channel called `bakrommet`.
+
 
 ## Course details
 
