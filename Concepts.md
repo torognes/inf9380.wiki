@@ -20,7 +20,8 @@ Implementation: python
 
 ### Accessing HPC infrastructure
 * interactive (ssh)
-* queueing system (SLURM and HTCondor) 
+* queueing system (SLURM and HTCondor)
+* containers
 
 ### Workflows
 * sdag, arrayrun (SLURM)
