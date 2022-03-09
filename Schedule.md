@@ -91,16 +91,6 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Wednesday 23 March 2022
 
-09.15-14.15 Free (for now)
-
-14.15-16.00 Parallel programming with R [BHM]
-
-16.15-17.00 Tour to see Fox cluster [SR++]
-
-
-
-### Thursday 24 March 2022
-
 09.15-11.00 HPC best practices [OWS]
 
 11.15-12.00 Performance analysis [OWS]
@@ -109,7 +99,20 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 13.15-14.00 Performance analysis, continued [OWS]
 
-14.15-17.00 Code and data management with version control [SR]
+14.15-16.00 Performance analysis, hands-on [OWS]
+
+
+### Thursday 24 March 2022
+
+09.15-12.00 Code and data management with version control [SR]
+
+12.00-13.15 Lunch break
+
+13.15-14.00 Code and data management with version control, continued  [SR]
+
+14.15-15.00 Tour to see Fox cluster [SR++]
+
+15.00-17.00 Pizza
 
 
 ### Friday 25 March 2022
@@ -120,6 +123,4 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 13.15-14.00 Cloud computing, continued [MP]
 
-14.15-16.00 Performance analysis hands-on [OWS]
-
-16.15-17.00 Course evaluation and goodbye
+14.15-15.00 Course evaluation and goodbye
