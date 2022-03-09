@@ -14,7 +14,7 @@ The Educloud Fox cluster will be used for hands-on exercises. All students will 
 
 ### Log in to Fox
 
-After you have obtained access and set up two-factor authentication, You can log in to Fox with `ssh ec-username@fox.educloud.no` (replace `ec-username` with your own).
+After you have obtained access and set up two-factor authentication, you can `ssh ec-username@fox.educloud.no` (replace `ec-username` with your own) to log in to one of the login nodes of the Fox cluster.
 
 * [Fox login](https://www.uio.no/english/services/it/research/platforms/edu-research/help/login-fox.html)
 
