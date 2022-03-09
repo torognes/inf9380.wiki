@@ -6,11 +6,9 @@ Initials | Name | Affiliation
 --- | --- | ---
 AA | [Abdulrahman Azab](https://www.usit.uio.no/english/about/organisation/rc/rss/staff/azab/) | USIT, UiO
 AS | [Arvind Sundaram](https://www.sequencing.uio.no/about/people/arvind-sundaram.html) | Dept. Med. Gen., OUS
-BHM | [Bjørn-Helge Mevik](https://www.usit.uio.no/english/about/organisation/rc/ris/staff/bhm/) | USIT, UiO
 DS | [Darren Starr](https://www.usit.uio.no/om/organisasjon/itf/fi/ansatte/darrenst/) | USIT, UiO
 GAH | [Ghadi S. Al Hajj](https://www.mn.uio.no/ifi/english/people/aca/ghadia/) | IFI, UiO
 JE | Jussi Enkovaara | CSC, Finland
-LT | Lene Tøftestuen | NORBIS, UiB
 ML | Martti Louhivuori | CSC, Finland
 MP | [Maiken Pedersen](https://www.usit.uio.no/om/organisasjon/itf/fi/ansatte/maikenp/index.html) | USIT, UiO
 OWS | [Ole Widar Saastad](https://www.usit.uio.no/om/organisasjon/itf/fi/ansatte/olews/index.html) | USIT, UiO
