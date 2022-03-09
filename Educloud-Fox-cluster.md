@@ -23,7 +23,7 @@ After you have obtained access and set up two-factor authentication, you can `ss
 
 * Our project account is called `ec34`.
 
-* You'll have access to the partitions `ifi-bigmem` (large memory node) and `ìfi-accel` (node with GPUs).
+* You'll have access to the special partitions `ifi_bigmem` (large memory node) and `ìfi_accel` (node with GPUs).
 
 * The storage area that will be used is in `/projects/ec34/inf9380`.
 
