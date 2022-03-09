@@ -15,8 +15,7 @@ The Educloud Fox cluster will be used for hands-on exercises. All students will 
 
 * If you have a Norwegian digital ID (BankID, MinID, BuyPass, Commfides): [Apply for access to Educloud](https://www.uio.no/english/services/it/research/platforms/edu-research/help/apply-membership.html). The project code is `ec34`. To speed up processing, please notify torognes@ifi.uio.no by email when you have applied.
 
-* If you do not have a Norwegian digital ID: Please contact torognes@ifi.uio.no with the following information: name, birthdate, 
-passport number, country of residence.
+* If you do not have a Norwegian digital ID: Please contact torognes@ifi.uio.no as soon as possible with the following information: name, birthdate, passport number, country of residence.
 
 
 ### Fox documentation
