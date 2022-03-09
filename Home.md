@@ -12,7 +12,7 @@ Register for the course at [NORBIS](https://forms.gle/mhfPZ4eor4mHgurn9). If pos
 
 If you are not already a UiO student or PhD guest it is now too late to earn credits for the course.
 
-The number of slots is limited to 30. There are currently 28 students, as of March 1st.
+The number of slots is limited to 30. The course is full.
 
 ## Changes due to the pandemic
 
@@ -20,13 +20,13 @@ The course will be given in person on the campus in Oslo. We strongly encourage 
 
 ## Course location
 
-The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in [Ole Johan Dahl's building](https://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) where the [Department of Informatics](https://www.mn.uio.no/ifi/english/index.html) is located. The seminar room is located in the northern end on floor 2 of the building in Gaustadalléen 23B.
+The course will be given on the campus of the University of Oslo from the 14th to the 25th of March 2022. We will use seminar room 2269 "Python" in [Ole Johan Dahl's building](https://www.uio.no/english/about/getting-around/areas/gaustad/ga06/) where the [Department of Informatics](https://www.mn.uio.no/ifi/english/index.html) is located. The seminar room is located in the northern end on floor 2 of the building in Gaustadalléen 23B in Oslo.
 
 ## Zoom
 
-A Zoom meeting will be set up for streaming of the course. The lectures on 21-22 March will be given remotely on Zoom.
+A Zoom meeting will be set up for streaming of the course. The lectures on 21-22 March and a few other lectures will be given remotely on Zoom.
 
-Zoom details will be distributed by email.
+Zoom details will be distributed by email and Mattermost.
 
 
 ## Collaboration with Mattermost
