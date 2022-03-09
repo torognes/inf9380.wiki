@@ -11,7 +11,9 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Monday 14 March 2022
 
-09.15-10.00 Introduction to the course [AA]
+09.15-09.30 Welcome and practical info [TR]
+
+09.30-10.00 Introduction to the course [AA]
 
 10.15-12.00 Computer Arithmetic [DS]
 
