@@ -34,9 +34,9 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 13.15-14.00 Job management with Slurm, continued [SR]
 
-14.15-15.00 Break
+14.00-14.45 Break
 
-15.15-17.00 High performance scientific computing [DS]
+14.45-16.30 High performance scientific computing [DS]
 
 
 ### Wednesday 16 March 2022
