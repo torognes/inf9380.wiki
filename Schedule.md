@@ -4,7 +4,7 @@ The course will be given on the campus of the University of Oslo from the 14th t
 
 Lecturers [indicated with initials] are listed on the [[people]] page.
 
-**Please note that the schedule below is very preliminary.**
+**Please note that the schedule below is preliminary.**
 
 
 ## Week 1
