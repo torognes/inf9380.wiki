@@ -47,7 +47,12 @@ Please see the following pages for details about the course:
 * [[Educloud Fox cluster]]
 
 ## Required equipment
-All students need to use their own laptop computer. An SSH terminal is required to access the server we will be using. Windows users should install [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
+All students need to use their own laptop computer. An SSH terminal is required to access the server we will be using. 
+
+Windows users should install:
+* [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+* [Gitbash](https://gitforwindows.org/) [Installation instructions](https://carpentries.github.io/workshop-template/#shell)
+* [Git for Windows](https://git-scm.com/download/win)
 
 ## Useful Material
 * Douglas Eadline: [High Performance Computing for Dummies](http://insidehpc.com/2012/09/free-download-hpc-for-dummies/)
