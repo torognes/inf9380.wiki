@@ -26,7 +26,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Tuesday 15 March 2022
 
-09.15-10.00 Introduction to parallel programming [TR]
+09.15-10.00 [Introduction to parallel programming](https://github.com/torognes/inf9380/blob/master/parallel-programming-intro/inf9380-2022-intro-parallel-programming.pdf) [TR]
 
 10.15-12.00 [Job management with Slurm](https://training.pages.sigma2.no/tutorials/hpc-intro/episodes/11-hpc-intro.html) [SR] 
 
