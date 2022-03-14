@@ -28,7 +28,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 09.15-10.00 Introduction to parallel programming [TR]
 
-10.15-12.00 Job management with Slurm [SR]
+10.15-12.00 Job management with Slurm [SR] [Tutorial](https://training.pages.sigma2.no/tutorials/hpc-intro/episodes/11-hpc-intro.html)
 
 12.00-13.15 Lunch break
 
