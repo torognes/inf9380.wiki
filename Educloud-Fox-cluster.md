@@ -19,6 +19,13 @@ After you have obtained access and set up two-factor authentication, you can `ss
 * [Fox login](https://www.uio.no/english/services/it/research/platforms/edu-research/help/login-fox.html)
 
 
+### Problems?
+
+* [New password?](https://research.educloud.no/password_reset) You can login with digital ID to get a new password.
+
+* [New QR code?](https://research.educloud.no/2fa_reset) You can login with digital ID to get a new QR code to reset 2FA authetication.
+
+
 ### Basic info
 
 * Our project account is called `ec34`.
