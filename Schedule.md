@@ -41,7 +41,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Wednesday 16 March 2022
 
-09.15-10.00 Introduction to sequencing, mapping and variant calling [TR]
+09.15-10.00 [Introduction to sequencing, mapping and variant calling](https://github.com/torognes/inf9380/blob/master/sequencing-mapping-intro/inf9380-2022-intro-sequencing-mapping.pdf) [TR]
 
 10.15-12.00 Bioinformatics workflows [AS]
 
