@@ -13,7 +13,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 09.15-09.30 Welcome and practical info [TR]
 
-09.30-10.00 Introduction to the course [AA]
+09.30-10.00 Introduction to the course (Zoom) [AA]
 
 10.15-12.00 Computer Arithmetic [DS]
 
@@ -52,24 +52,24 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Thursday 17 March 2022
 
-09.15-12.00 Bioinformatics workflows, continued [AS]
+09.15-12.00 Bioinformatics workflows with [Nextflow](https://www.nextflow.io) [AS]
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Slurm workflows [AA]
+13.15-14.00 Slurm workflows (Zoom) [AA]
 
-14.15-17.00 Introduction to containers [AA]
+14.15-17.00 Introduction to containers (Zoom) [AA]
 
 20.00-23.00 Dinner at Olivia, Aker brygge
 
 
 ### Friday 18 March 2022
 
-09.15-12.00 Introduction to containers, continued [AA]
+09.15-12.00 Introduction to containers, continued (Zoom) [AA]
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Introduction to containers, continued [AA]
+13.15-14.00 Introduction to containers, continued (Zoom) [AA]
 
 14.15-17.00 Bioinformatics workflows with containers [AS]
 
@@ -79,20 +79,20 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Monday 21 March 2022
 
-09.15-12.00 [Programming for High-Performance Computing, NumPy](https://github.com/csc-training/hpc-python/tree/norbis-inf9380) [ML+JE]
+09.15-12.00 [Programming for High-Performance Computing, NumPy](https://github.com/csc-training/hpc-python/tree/norbis-inf9380) (Zoom) [ML+JE]
 
 12.00-13.15 Lunch break
 
-13.15-17.00 Programming for High-Performance Computing, Numpy, continued [ML+JE]
+13.15-17.00 Programming for High-Performance Computing, Numpy, continued (Zoom) [ML+JE]
 
 
 ### Tuesday 22 March 2022
 
-09.15-12.00 Programming for High-Performance Computing, mpi4py [ML+JE]
+09.15-12.00 Programming for High-Performance Computing, mpi4py (Zoom) [ML+JE]
 
 12.00-13.15 Lunch break
 
-13.15-17.00 Programming for High-Performance Computing, mpi4py, continued [ML+JE]
+13.15-17.00 Programming for High-Performance Computing, mpi4py, continued (Zoom) [ML+JE]
 
 
 ### Wednesday 23 March 2022
