@@ -55,6 +55,7 @@ Windows users should install:
 * [Git for Windows](https://git-scm.com/download/win)
 
 ## Useful Material
+* [CSC training material](https://github.com/csc-training/hpc-python/tree/norbis-inf9380)
 * Douglas Eadline: [High Performance Computing for Dummies](http://insidehpc.com/2012/09/free-download-hpc-for-dummies/)
 * Victor Eijkhout: [Introduction to High-Performance Scientific Computing](https://victoreijkhout.github.io/) (Free, CC-BY)
 * [Git for research](https://github.com/leondutoit/git-for-research)
