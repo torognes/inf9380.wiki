@@ -79,7 +79,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Monday 21 March 2022
 
-09.15-12.00 Programming for High-Performance Computing, NumPy [ML+JE]
+09.15-12.00 [Programming for High-Performance Computing, NumPy](https://github.com/csc-training/hpc-python/tree/norbis-inf9380) [ML+JE]
 
 12.00-13.15 Lunch break
 
