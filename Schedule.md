@@ -65,9 +65,9 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Friday 18 March 2022
 
-09.15-12.00 Introduction to containers, continued (Zoom) [AA]
+09.00-12.15 Introduction to containers, continued (Zoom) [AA]
 
-12.00-13.15 Lunch break
+12.15-13.15 Lunch break
 
 13.15-14.00 Introduction to containers, continued (Zoom) [AA]
 
