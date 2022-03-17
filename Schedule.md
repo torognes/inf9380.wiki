@@ -56,16 +56,16 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Slurm workflows (Zoom) [AA]
+13.15-14.00 [Slurm workflows](https://github.com/abdulrahmanazab/sdag) (Zoom) [AA]
 
-14.15-17.00 Introduction to containers (Zoom) [AA]
+14.15-17.00 [Introduction to containers](https://github.com/abdulrahmanazab/docker-training-neic/tree/norbis-2022) (Zoom) [AA]
 
 20.00-23.00 Dinner at Olivia, Aker brygge
 
 
 ### Friday 18 March 2022
 
-09.00-12.15 Introduction to containers, continued (Zoom) [AA]
+09.00-12.15 [Introduction to containers, continued](https://github.com/abdulrahmanazab/docker-training-neic/tree/norbis-2022) (Zoom) [AA]
 
 12.15-13.15 Lunch break
 
