@@ -84,17 +84,17 @@ Programming for High-Performance Computing, NumPy (Zoom) [ML+JE]
 * [Course material](https://github.com/csc-training/hpc-python/tree/norbis-inf9380)
 * [Slides](https://kannu.csc.fi/s/4w2iSetdbpdP3Ao)
 
-09.00 - 10.00 NumPy basics
+09.15 - 10.00 NumPy basics
 
-10.00 - 11.00 Advanced NumPy
+10.15 - 11.00 Advanced NumPy
 
-11.00 - 12.00 Performance analysis
+11.15 - 12.00 Performance analysis
 
-12.00 - 13.00 Lunch break
+12.15 - 13.15 Lunch break
 
-13.00 - 16.00 Hands-on exercises
+13.15 - 16.15 Hands-on exercises
 
-16.00 - 16.15 Wrap up and Q & A
+16.15 - 16.30 Wrap up and Q & A
 
 
 ### Tuesday 22 March 2022
@@ -104,17 +104,17 @@ Programming for High-Performance Computing, mpi4py (Zoom) [ML+JE]
 * [Course material](https://github.com/csc-training/hpc-python/tree/norbis-inf9380)
 * [Slides](https://kannu.csc.fi/s/4w2iSetdbpdP3Ao)
 
-09.00 - 10.00 Getting started with MPI
+09.15 - 10.00 Getting started with MPI
 
-10.00 - 11.00 P2P
+10.15 - 11.00 P2P
 
-11.00 - 12.00 Collectives
+11.15 - 12.00 Collectives
 
-12.00 - 13.00 Lunch break
+12.15 - 13.15 Lunch break
 
-13.00 - 16.00 Hands-on exercises
+13.15 - 16.00 Hands-on exercises
 
-16.00 - 16.15 Wrap up and Q & A
+16.15 - 16.30 Wrap up and Q & A
 
 
 ### Wednesday 23 March 2022
