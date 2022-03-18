@@ -69,7 +69,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 12.15-13.15 Lunch break
 
-13.15-14.00 Introduction to containers, continued (Zoom) [AA]
+13.15-14.15 Break
 
 14.15-17.00 Bioinformatics workflows with containers [AS]
 
