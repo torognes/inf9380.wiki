@@ -79,7 +79,7 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Monday 21 March 2022
 
-Programming for High-Performance Computing, NumPy (Zoom) [ML+JE]
+Python in High-Performance Computing, NumPy (Zoom) [ML+JE]
 
 * [Course material](https://github.com/csc-training/hpc-python/tree/norbis-inf9380)
 * [Slides](https://github.com/torognes/inf9380/blob/master/programming-for-hpc/python-hpc-slides.pdf)
@@ -99,7 +99,7 @@ Programming for High-Performance Computing, NumPy (Zoom) [ML+JE]
 
 ### Tuesday 22 March 2022
 
-Programming for High-Performance Computing, mpi4py (Zoom) [ML+JE]
+Python in High-Performance Computing, mpi4py (Zoom) [ML+JE]
 
 09.15 - 10.00 Getting started with MPI
 
