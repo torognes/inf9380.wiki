@@ -129,7 +129,7 @@ Python in High-Performance Computing, mpi4py (Zoom) [ML+JE]
 
 ### Thursday 24 March 2022
 
-09.15-12.00 Code and data management with version control [SR]
+09.15-12.00 [Code and data management with version control](https://coderefinery.org/git-intro/) [SR]
 
 12.00-13.15 Lunch break
 
