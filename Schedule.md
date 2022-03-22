@@ -43,7 +43,9 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 09.15-10.00 [Introduction to sequencing, mapping and variant calling](https://github.com/torognes/inf9380/blob/master/sequencing-mapping-intro/inf9380-2022-intro-sequencing-mapping.pdf) [TR]
 
-10.15-12.00 Bioinformatics workflows [AS]
+10.15-12.00 [Bioinformatics workflows](https://github.com/torognes/inf9380/tree/master/bioinformatics-workflows/VariantCalling_week1_Wed.pdf) [AS]
+
+* [Materials](https://github.com/torognes/inf9380/tree/master/bioinformatics-workflows)
 
 12.00-13.15 Lunch break
 
@@ -52,7 +54,9 @@ Lecturers [indicated with initials] are listed on the [[people]] page.
 
 ### Thursday 17 March 2022
 
-09.15-12.00 Bioinformatics workflows with [Nextflow](https://www.nextflow.io) [AS]
+09.15-12.00 [Bioinformatics workflows with Nextflow](https://github.com/torognes/inf9380/tree/master/bioinformatics-workflows/Nextflow_week1_Thu.pdf) [AS]
+
+* [Materials](https://github.com/torognes/inf9380/tree/master/bioinformatics-workflows)
 
 12.00-13.15 Lunch break
 
