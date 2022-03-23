@@ -120,13 +120,13 @@ Python in High-Performance Computing, mpi4py (Zoom) [ML+JE]
 
 ### Wednesday 23 March 2022
 
-09.15-11.00 HPC best practices [OWS]
+09.15-11.00 [HPC best practices](https://github.com/torognes/inf9380/blob/master/hpc-best-practices/HPC - Best Practices.pdf) [OWS]
 
-11.15-12.00 Performance analysis [OWS]
+11.15-12.00 [Performance analysis, part 1](https://github.com/torognes/inf9380/blob/master/performance-analysis/Performance analysis - Part 1.pdf) [OWS]
 
 12.00-13.15 Lunch break
 
-13.15-14.00 Performance analysis, continued [OWS]
+13.15-14.00 [Performance analysis, part 2](https://github.com/torognes/inf9380/blob/master/performance-analysis/Performance analysis - Part 2.pdf) [OWS]
 
 14.15-16.00 Performance analysis, hands-on [OWS]
 
