@@ -130,6 +130,8 @@ Python in High-Performance Computing, mpi4py (Zoom) [ML+JE]
 
 14.15-16.00 Performance analysis, hands-on [OWS]
 
+* Please see instructions in `/projects/ec34/inf9380/Exercises-23.Mar` on Fox.
+
 
 ### Thursday 24 March 2022
 
