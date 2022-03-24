@@ -148,7 +148,7 @@ Python in High-Performance Computing, mpi4py (Zoom) [ML+JE]
 
 ### Friday 25 March 2022
 
-09.15-12.00 Cloud computing [MP]
+09.15-12.00 [Cloud computing](https://github.com/torognes/inf9380/tree/master/cloud) [MP]
 
 12.00-13.15 Lunch break
 
