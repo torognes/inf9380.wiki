@@ -7,3 +7,5 @@ The exam problems will be handed out a few days after the lectures are over (in 
 There will be ample time (approx 1 month) to carry out the project before the report must be submitted.
 
 Further details will be given later.
+
+**Update:** The exam is a bit delayed. The plan is to hand it out in the first week of April.
