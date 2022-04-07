@@ -8,4 +8,4 @@ There will be ample time (approx 1 month) to carry out the project before the re
 
 Further details will be given later.
 
-**Update:** The exam is a bit delayed. The plan is to hand it out in the first week of April.
+**Update:** The exam is unfortunately delayed. The plan is to hand it out on 25 April.
