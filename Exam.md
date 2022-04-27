@@ -11,3 +11,5 @@ Further details will be given later.
 **Update 25 April:** The exam was distributed on 25 April 2022. The submission deadline is 25 May at 17.00.
 
 **Update 27 April:** It seems like `singularity` is not installed on all Fox nodes. If it won't run you could try adding `#SBATCH --partition=ifi_bigmem` to your slurm script. The problem has been reported to USIT.
+
+**Update 27 April:** The earlier problem with Singularity on Fox has been solved.
