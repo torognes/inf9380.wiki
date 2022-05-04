@@ -12,4 +12,6 @@ Further details will be given later.
 
 **Update 27 April:** It seems like `singularity` is not installed on all Fox nodes. If it won't run you could try adding `#SBATCH --partition=ifi_bigmem` to your slurm script. The problem has been reported to USIT.
 
-**Update 27 April:** The earlier problem with Singularity on Fox has been solved.
+**Update 27 April:** The earlier problem with Singularity on Fox have been solved.
+
+**Update 4 May:** Do not run `singularity pull` or `singularity build` from a login node. Use an interactive node (int-1, ..., int-4) or a compute node, otherwise you may get an error.
