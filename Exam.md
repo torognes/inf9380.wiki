@@ -15,3 +15,5 @@ Further details will be given later.
 **Update 27 April:** The earlier problem with Singularity on Fox have been solved.
 
 **Update 4 May:** Do not run `singularity pull` or `singularity build` from a login node. Use an interactive node (int-1, ..., int-4) or a compute node, otherwise you may get an error.
+
+**Update 5 May:** To run Trimmomatic from within the mentioned vc_norbis image, please use this command `java -jar /opt/conda/share/trimmomatic-0.38-1/trimmomatic.jar` or simply `trimmomatic`.
